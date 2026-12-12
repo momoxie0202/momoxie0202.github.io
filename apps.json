@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-08",
+  "generatedAt": "2026-12-12",
   "categories": {
     "game": {
       "ar": "ألعاب",
@@ -94,11 +94,15 @@
       "appStoreId": "6757357535",
       "bundleId": "com.momoxie.undercoverGame",
       "category": "game",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/07/89/84078916-82ea-a47c-52b6-04292f7d9d41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/ee/a2/a9eea215-71c0-49d0-d5f8-30bf56672198/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "Who's the Spy? Imposter Game",
           "subtitle": "Group Party Games with Friends"
+        },
+        "es": {
+          "name": "El infiltrado: Juego impostor",
+          "subtitle": "Juegos en grupo sin internet"
         },
         "fr": {
           "name": "Qui est l'imposteur ? Jeu",
@@ -112,13 +116,25 @@
           "name": "Wer ist Spion? Party Spiele",
           "subtitle": "Gruppenspiele: Imposter finden"
         },
-        "it": {
-          "name": "Chi è la spia? Impostore",
-          "subtitle": "Giochi di gruppo e per feste"
+        "th": {
+          "name": "Undercover: เกมไม่ใช้เน็ต",
+          "subtitle": "เกมทายคำ เล่นกับเพื่อนหลายคน"
         },
-        "sv": {
-          "name": "Vem är spionen? Partyspel",
-          "subtitle": "Imposter ordspel med vänner"
+        "da": {
+          "name": "Hvem er spionen? Festspil",
+          "subtitle": "Imposter ordspil med venner"
+        },
+        "id": {
+          "name": "Siapa Mata-mata? Game Imposter",
+          "subtitle": "Game tebak kata seru bersama"
+        },
+        "nl": {
+          "name": "Wie is de Spion? Groepsspel",
+          "subtitle": "Groepsspellen met imposter"
+        },
+        "ja": {
+          "name": "ワードウルフ：パーティーゲーム",
+          "subtitle": "人狼風の言葉当て・複数人で遊べる"
         },
         "tr": {
           "name": "Casus Kim? Kelime, Grup Oyunu",
@@ -126,59 +142,107 @@
         },
         "zh_Hans": {
           "name": "谁是卧底? - 破冰聚会游戏",
-          "subtitle": "轮流描述题目不准直接说答案，找出「谁是卧底」"
-        },
-        "zh_Hant": {
-          "name": "誰是臥底? - 派對遊戲・破冰聚會遊戲・多人團康",
-          "subtitle": "2000+題輪流描述不說破，投票揪出臥底"
-        },
-        "th": {
-          "name": "ใครคือสายลับ? เกมปาร์ตี้",
-          "subtitle": "เกมทายคำ เล่นกับเพื่อนหลายคน"
-        },
-        "ms": {
-          "name": "Siapa Penyusup? Party Game",
-          "subtitle": "Teka perkataan, cari imposter"
-        },
-        "nb": {
-          "name": "Hvem er spionen? Ordspill",
-          "subtitle": "Imposter-spill med venner"
-        },
-        "id": {
-          "name": "Siapa Mata-mata? Game Imposter",
-          "subtitle": "Game tebak kata seru bersama"
-        },
-        "pl": {
-          "name": "Kto jest szpiegiem? Impostor",
-          "subtitle": "Gry imprezowe i grupowe"
-        },
-        "es": {
-          "name": "¿Quién es el impostor? Juego",
-          "subtitle": "Juegos de fiesta y en grupo"
-        },
-        "ja": {
-          "name": "ワードウルフ：パーティーゲーム",
-          "subtitle": "人狼風の言葉当て・複数人で遊べる"
+          "subtitle": "多人猜词派对，没网络也能玩"
         },
         "vi": {
           "name": "Ai là gián điệp? Game nhóm",
           "subtitle": "Game đoán từ chơi cùng bạn bè"
         },
-        "nl": {
-          "name": "Wie is de Spion? Groepsspel",
-          "subtitle": "Groepsspellen met imposter"
+        "zh_Hant": {
+          "name": "誰是臥底? - 派對遊戲・破冰聚會遊戲・多人團康",
+          "subtitle": "團體遊戲・猜詞遊戲｜2000+題投票揪出臥底"
+        },
+        "ms": {
+          "name": "Siapa Penyusup? Party Game",
+          "subtitle": "Teka perkataan, cari imposter"
+        },
+        "sv": {
+          "name": "Vem är spionen? Partyspel",
+          "subtitle": "Imposter ordspel med vänner"
+        },
+        "ko": {
+          "name": "라이어 게임: 단체 파티게임",
+          "subtitle": "단어 맞히기로 스파이 찾기"
         },
         "ru": {
           "name": "Кто шпион? Игры для компании",
           "subtitle": "Угадай слово, найди самозванца"
         },
-        "ko": {
-          "name": "스파이는 누구? 단체 파티게임",
-          "subtitle": "라이어 게임: 단어 맞히기로 스파이 찾기"
+        "pl": {
+          "name": "Kto jest szpiegiem? Impostor",
+          "subtitle": "Gry imprezowe i grupowe"
         },
-        "da": {
-          "name": "Hvem er spionen? Festspil",
-          "subtitle": "Imposter ordspil med venner"
+        "it": {
+          "name": "Chi è la spia? Impostore",
+          "subtitle": "Giochi di gruppo e per feste"
+        },
+        "nb": {
+          "name": "Hvem er spionen? Ordspill",
+          "subtitle": "Imposter-spill med venner"
+        },
+        "bn": {
+          "name": "গুপ্তচর কে? Imposter Game",
+          "subtitle": "বন্ধুদের সাথে অফলাইন পার্টি"
+        },
+        "sk": {
+          "name": "Kto je špión? Impostor hra",
+          "subtitle": "Párty hra bez internetu"
+        },
+        "ar": {
+          "name": "من الجاسوس؟ لعبة امبوستر",
+          "subtitle": "العاب جماعية بدون نت مع الشلة"
+        },
+        "ta": {
+          "name": "உளவாளி யார்? Imposter Game",
+          "subtitle": "நண்பர்களுடன் ஆஃப்லைன் பார்ட்டி"
+        },
+        "ca": {
+          "name": "L'infiltrat: Joc de l'impostor",
+          "subtitle": "Jocs de grup sense wifi"
+        },
+        "el": {
+          "name": "Ο κατάσκοπος - Imposter",
+          "subtitle": "Παιχνίδι παρέας χωρίς ίντερνετ"
+        },
+        "cs": {
+          "name": "Kdo je špion? Impostor hra",
+          "subtitle": "Párty hry bez internetu"
+        },
+        "te": {
+          "name": "గూఢచారి ఎవరు? Spy Party Game",
+          "subtitle": "స్నేహితులతో ఆఫ్‌లైన్ గేమ్"
+        },
+        "hr": {
+          "name": "誰是臥底? - 派對遊戲・破冰聚會遊戲・多人團康",
+          "subtitle": "團體遊戲・猜詞遊戲｜2000+題投票揪出臥底"
+        },
+        "sl": {
+          "name": "Kdo je vohun? Impostor igra",
+          "subtitle": "Družabna igra brez interneta"
+        },
+        "hi": {
+          "name": "जासूस कौन? Spy Party Game",
+          "subtitle": "दोस्तों संग ऑफ़लाइन ग्रुप गेम"
+        },
+        "fi": {
+          "name": "Kuka on vakooja? Imposter",
+          "subtitle": "Seurapelit & juhlapeli offline"
+        },
+        "he": {
+          "name": "מי המרגל? משחק Imposter",
+          "subtitle": "משחק קבוצתי בלי אינטרנט"
+        },
+        "ro": {
+          "name": "Cine e spionul? Impostor",
+          "subtitle": "Jocuri de petrecere fără net"
+        },
+        "uk": {
+          "name": "Хто шпигун? Гра Imposter",
+          "subtitle": "Гра для компанії без інтернету"
+        },
+        "hu": {
+          "name": "Ki a kém? Imposter játék",
+          "subtitle": "Társasjáték internet nélkül"
         }
       }
     },
@@ -186,11 +250,11 @@
       "appStoreId": "6778296953",
       "bundleId": "com.momoxie.drawguess",
       "category": "game",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/a7/41/91a74101-26a2-e8c3-086e-42204dd7f92e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/0c/82/530c8288-7e23-f817-570e-c07525015064/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
-          "name": "Draw & Guess - Party Game",
-          "subtitle": "Drawing game for friends"
+          "name": "Draw & Guess: Party Games",
+          "subtitle": "Offline Drawing Guessing Game"
         },
         "es": {
           "name": "Dibuja y Adivina: Fiestas",
@@ -208,37 +272,133 @@
           "name": "Zeichnen & Raten – Partyspiel",
           "subtitle": "Stille Post mit Bildern"
         },
-        "th": {
-          "name": "วาดแล้วทาย - เกมปาร์ตี้วาดภาพ",
-          "subtitle": "ทายคำจากภาพ เล่นกับเพื่อน"
+        "ca": {
+          "name": "Dibuixa i Endevina - Jocs",
+          "subtitle": "Per jugar en grup sense wifi"
         },
         "it": {
           "name": "Disegna e Indovina: In gruppo",
           "subtitle": "Telefono senza fili disegnato"
         },
         "id": {
-          "name": "Gambar & Tebak - Game Pesta",
-          "subtitle": "Tebak kata & estafet, offline"
+          "name": "Gambar & Tebak - Game Kelompok",
+          "subtitle": "Tebak gambar & kata, offline"
+        },
+        "th": {
+          "name": "วาดแล้วทาย - เกมปาร์ตี้วาดภาพ",
+          "subtitle": "ทายภาพ ใบ้คำ เกมออฟไลน์"
         },
         "ja": {
           "name": "お絵かき当て - パーティーゲーム",
-          "subtitle": "スマホ1台ですぐ盛り上がる"
-        },
-        "zh_Hans": {
-          "name": "你画我猜 - 派对游戏",
-          "subtitle": "一部手机，聚会马上开局"
-        },
-        "zh_Hant": {
-          "name": "你畫我猜 - 派對遊戲",
-          "subtitle": "一支手機，聚會馬上開局"
-        },
-        "vi": {
-          "name": "Vẽ & Đoán - Game tiệc vẽ hình",
-          "subtitle": "Vẽ đoán chữ, chơi nhóm offline"
+          "subtitle": "お絵描き伝言ゲーム・スマホ1台で大人数"
         },
         "ko": {
-          "name": "그림 맞히기 - 파티게임",
-          "subtitle": "휴대폰 한 대로 바로 시작"
+          "name": "그림 맞히기 - 단체게임·파티게임",
+          "subtitle": "그림 맞추기 퀴즈, 폰 한 대로 시작"
+        },
+        "zh_Hant": {
+          "name": "你畫我猜 - 多人聚會派對遊戲",
+          "subtitle": "畫畫遊戲・團康破冰，一支手機開局"
+        },
+        "zh_Hans": {
+          "name": "你画我猜 - 多人聚会派对游戏",
+          "subtitle": "画画游戏・团建破冰，一部手机开局"
+        },
+        "vi": {
+          "name": "Vẽ & Đoán: Game Nhóm Offline",
+          "subtitle": "Đoán chữ, chơi cùng bạn bè"
+        },
+        "te": {
+          "name": "గీసి కనిపెట్టు - పార్టీ గేమ్",
+          "subtitle": "ఇంటర్నెట్ లేకుండా ఆడుకోండి"
+        },
+        "hi": {
+          "name": "ड्रॉ और गेस - पार्टी गेम्स",
+          "subtitle": "बिना इंटरनेट, ड्रॉ करो और बूझो"
+        },
+        "sl": {
+          "name": "Riši in ugani: Družabna igra",
+          "subtitle": "Kviz z risanjem brez interneta"
+        },
+        "ro": {
+          "name": "Desenează și Ghicește în grup",
+          "subtitle": "Jocuri fără internet și quiz"
+        },
+        "ar": {
+          "name": "ارسم وخمّن - العاب جماعية",
+          "subtitle": "خمن الرسمة والكلمة بدون نت"
+        },
+        "uk": {
+          "name": "Малюй і вгадуй: для компанії",
+          "subtitle": "Вгадай слово без інтернету"
+        },
+        "nl": {
+          "name": "Tekenen & Raden - Partyspel",
+          "subtitle": "Offline groepsspel zonder wifi"
+        },
+        "ta": {
+          "name": "வரைந்து கண்டுபிடி: பார்ட்டி",
+          "subtitle": "இணையம் இல்லாமல் வரைந்து ஆடு"
+        },
+        "he": {
+          "name": "צייר ונחש - משחקי חברה",
+          "subtitle": "משחק קבוצתי בלי אינטרנט"
+        },
+        "ru": {
+          "name": "Рисуй и угадывай: для компании",
+          "subtitle": "Угадай слово без интернета"
+        },
+        "pl": {
+          "name": "Rysuj i Zgaduj: Kalambury",
+          "subtitle": "Gry towarzyskie bez internetu"
+        },
+        "nb": {
+          "name": "Tegn og gjett – Tegnespill",
+          "subtitle": "Offline spill for hele gjengen"
+        },
+        "el": {
+          "name": "Ζωγράφισε και Μάντεψε: Παρέα",
+          "subtitle": "Παιχνίδια χωρίς ίντερνετ"
+        },
+        "fi": {
+          "name": "Piirrä & Arvaa - Seurapelit",
+          "subtitle": "Juhlapeli ja sanapeli offline"
+        },
+        "sv": {
+          "name": "Rita & Gissa - Sällskapsspel",
+          "subtitle": "Festspel & frågesport offline"
+        },
+        "cs": {
+          "name": "Kresli a hádej: Párty hry",
+          "subtitle": "Šarády a hry bez internetu"
+        },
+        "bn": {
+          "name": "ড্র অ্যান্ড গেস - পার্টি গেম",
+          "subtitle": "ছবি এঁকে শব্দ আন্দাজ, অফলাইনে"
+        },
+        "hu": {
+          "name": "Rajzolj és találd ki – Kvíz",
+          "subtitle": "Társasjáték internet nélkül"
+        },
+        "tr": {
+          "name": "Çiz ve Tahmin Et: Parti Oyunu",
+          "subtitle": "İnternetsiz grup oyunları"
+        },
+        "ms": {
+          "name": "Lukis & Teka - Teka Gambar",
+          "subtitle": "Teka teki & kuiz, main offline"
+        },
+        "hr": {
+          "name": "Crtaj i pogodi: Društvene igre",
+          "subtitle": "Igre bez interneta za ekipu"
+        },
+        "da": {
+          "name": "Tegn & Gæt - Selskabsspil",
+          "subtitle": "Offline festspil og quiz"
+        },
+        "sk": {
+          "name": "Kresli a hádaj: Hra pre partiu",
+          "subtitle": "Zábava bez internetu a wifi"
         }
       }
     },
@@ -246,19 +406,19 @@
       "appStoreId": "6777689064",
       "bundleId": "com.momoxie.truthOrDare",
       "category": "game",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/24/f7/c024f739-67f2-2a03-ce59-6de08b154901/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/a5/c5/d6a5c518-8581-4f7f-df4a-eb4b5059f92b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
-          "name": "Truth or Dare - Spin & Party",
-          "subtitle": "Bottle, Wheel & Couples Game"
+          "name": "Truth or Dare: Party Games Fun",
+          "subtitle": "Spin the Bottle & Couples Game"
         },
         "es": {
           "name": "Verdad o Reto - Juego Fiesta",
-          "subtitle": "Gira la botella y la ruleta"
+          "subtitle": "Juego de la botella y parejas"
         },
         "fr": {
           "name": "Action ou Vérité – Entre Amis",
-          "subtitle": "Jeu de soirée, bouteille, roue"
+          "subtitle": "Jeux de soirée & jeu couple"
         },
         "pt": {
           "name": "Verdade ou Desafio – Amigos",
@@ -266,43 +426,135 @@
         },
         "de": {
           "name": "Wahrheit oder Pflicht – Dreh",
-          "subtitle": "Flaschendrehen & Glücksrad"
-        },
-        "ru": {
-          "name": "Правда или действие – Друзья",
-          "subtitle": "Бутылочка и колесо фортуны"
-        },
-        "vi": {
-          "name": "Thật hay Thách - Trò chơi nhóm",
-          "subtitle": "Vòng quay, cặp đôi, bạn bè"
-        },
-        "zh_Hant": {
-          "name": "真心話大冒險－派對聚會轉盤遊戲",
-          "subtitle": "聚會神器・情侶遊戲・情侶互動題目"
-        },
-        "ja": {
-          "name": "真実か挑戦か－パーティーゲーム",
-          "subtitle": "カップルゲーム＆ルーレットで盛り上がる"
-        },
-        "th": {
-          "name": "จริงหรือกล้า - เกมปาร์ตี้",
-          "subtitle": "เกมเล่นกับเพื่อน วงล้อหมุน"
+          "subtitle": "Flaschendrehen & Paarspiele"
         },
         "zh_Hans": {
           "name": "真心话大冒险－派对聚会转盘游戏",
-          "subtitle": "聚会神器・情侣游戏・情侣互动题目"
-        },
-        "id": {
-          "name": "Truth or Dare: Game Pesta Seru",
-          "subtitle": "Pertanyaan Pasangan & Couple"
-        },
-        "ko": {
-          "name": "진실 혹은 도전 - 파티 게임",
-          "subtitle": "병 돌리기·룰렛·커플 게임"
+          "subtitle": "情侣游戏・喝酒游戏・团康惩罚题目"
         },
         "it": {
           "name": "Obbligo o Verità – Amici",
-          "subtitle": "Gioco della bottiglia e ruota"
+          "subtitle": "Gioco della bottiglia & coppie"
+        },
+        "id": {
+          "name": "Truth or Dare: Jujur Tantangan",
+          "subtitle": "Game Pasangan & Roda Putar"
+        },
+        "ko": {
+          "name": "진실 혹은 도전 - 파티 게임",
+          "subtitle": "술게임·진실게임·커플게임·병 돌리기"
+        },
+        "ja": {
+          "name": "真実か挑戦か－カップル＆パーティーゲーム",
+          "subtitle": "罰ゲーム・飲みゲーム・王様ゲーム"
+        },
+        "ru": {
+          "name": "Правда или действие – фанты",
+          "subtitle": "Бутылочка и игры для пар"
+        },
+        "th": {
+          "name": "จริงหรือกล้า: Truth or Dare",
+          "subtitle": "เกมวงเหล้า เกมคู่รัก วงล้อหมุน"
+        },
+        "zh_Hant": {
+          "name": "真心話大冒險－派對聚會轉盤遊戲",
+          "subtitle": "情侶遊戲・喝酒遊戲・團康懲罰題目"
+        },
+        "vi": {
+          "name": "Thật hay Thách: Truth or Dare",
+          "subtitle": "Game nhậu, cặp đôi, vòng quay"
+        },
+        "bn": {
+          "name": "ট্রুথ অর ডেয়ার: পার্টি গেম",
+          "subtitle": "বোতল ঘোরাও, কাপল গেম, অফলাইন"
+        },
+        "nl": {
+          "name": "Waarheid of Durven: Partyspel",
+          "subtitle": "Drankspel en spel voor koppels"
+        },
+        "ro": {
+          "name": "Adevăr sau provocare: Cupluri",
+          "subtitle": "Jocuri de petrecere și cupluri"
+        },
+        "sl": {
+          "name": "Resnica ali izziv: igra za žur",
+          "subtitle": "Steklenička in igre za pare"
+        },
+        "ta": {
+          "name": "Truth or Dare: பார்ட்டி கேம்",
+          "subtitle": "Spin the Bottle & Couple Games"
+        },
+        "el": {
+          "name": "Θάρρος ή Αλήθεια – Πάρτι",
+          "subtitle": "Για ζευγάρια, παρέα, μπουκάλι"
+        },
+        "te": {
+          "name": "Truth or Dare: పార్టీ గేమ్",
+          "subtitle": "Spin the Bottle & Couple Games"
+        },
+        "cs": {
+          "name": "Pravda nebo úkol: párty hry",
+          "subtitle": "Flaška, hry pro páry, offline"
+        },
+        "he": {
+          "name": "אמת או חובה – משחק לחבר'ה",
+          "subtitle": "בקבוק, משחק זוגי ובלי אינטרנט"
+        },
+        "fi": {
+          "name": "Totuus vai tehtävä – bileet",
+          "subtitle": "Seurapelit ja pullonpyöritys"
+        },
+        "hi": {
+          "name": "Truth or Dare – सच या हिम्मत",
+          "subtitle": "Spin the Bottle & Couple Games"
+        },
+        "ar": {
+          "name": "صراحة أم جرأة: ألعاب جماعية",
+          "subtitle": "لعبة الزجاجة للأزواج بدون نت"
+        },
+        "pl": {
+          "name": "Prawda czy wyzwanie – Butelka",
+          "subtitle": "Gry imprezowe i gry dla par"
+        },
+        "sk": {
+          "name": "Pravda alebo výzva – párty hra",
+          "subtitle": "Fľaša, hry pre páry, offline"
+        },
+        "hr": {
+          "name": "Istina ili izazov – Zabava",
+          "subtitle": "Igre za parove i bez interneta"
+        },
+        "hu": {
+          "name": "Felelsz vagy mersz – Party",
+          "subtitle": "Ivós és páros társasjáték"
+        },
+        "uk": {
+          "name": "Правда чи дія: фанти для пар",
+          "subtitle": "Гра без інтернету для компанії"
+        },
+        "ms": {
+          "name": "Truth or Dare: Permainan Parti",
+          "subtitle": "Benar atau Cabar & pasangan"
+        },
+        "nb": {
+          "name": "Sannhet eller konsekvens: Fest",
+          "subtitle": "Drikkespill og spill for par"
+        },
+        "sv": {
+          "name": "Sanning eller konsekvens: Spel",
+          "subtitle": "Drickspel & snurra flaskan"
+        },
+        "ca": {
+          "name": "Veritat o repte: jocs de festa",
+          "subtitle": "Ampolla, parelles i sense wifi"
+        },
+        "da": {
+          "name": "Sandhed/konsekvens: Festspil",
+          "subtitle": "Drukspil og spil for par"
+        },
+        "tr": {
+          "name": "Doğruluk mu Cesaret mi: Oyun",
+          "subtitle": "Şişe çevirmece, çift oyunları"
         }
       }
     },
@@ -310,7 +562,7 @@
       "appStoreId": "6757603710",
       "bundleId": "com.momoxie.charades",
       "category": "game",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/2b/44/ef2b44ae-7927-ad9f-f04d-fd5e7449552c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/23/aa/3e23aa1a-510f-22b8-17b0-a266ee660ec3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "Charades - Forehead Guessing",
@@ -328,9 +580,13 @@
           "name": "Stirnraten - Pantomime Spiel",
           "subtitle": "Scharade & Partyspiel für alle"
         },
-        "vi": {
-          "name": "Đoán Chữ Cùng Nhau: Game Nhóm",
-          "subtitle": "Trò chơi đoán từ cho tiệc tùng"
+        "es": {
+          "name": "Charadas: Juego de la Frente",
+          "subtitle": "Mímica y juegos de fiesta"
+        },
+        "zh_Hans": {
+          "name": "你演我猜 - 比划猜词聚会游戏",
+          "subtitle": "团建派对必玩，2600 题海量题库"
         },
         "ja": {
           "name": "ジェスチャーゲーム - お題当て",
@@ -340,25 +596,21 @@
           "name": "比手畫腳 - 你演我猜・猜詞遊戲",
           "subtitle": "派對團康必玩，2600 題在地題庫"
         },
+        "ko": {
+          "name": "몸으로 말해요 - 제스처 게임",
+          "subtitle": "스피드퀴즈 단어 맞추기 파티게임"
+        },
         "id": {
           "name": "Tebak Gaya - Game Pesta",
           "subtitle": "Tebak Kata di Kepala, Seru!"
         },
+        "vi": {
+          "name": "Đoán Chữ Cùng Nhau: Game Nhóm",
+          "subtitle": "Trò chơi đoán từ cho tiệc tùng"
+        },
         "th": {
           "name": "เกมใบ้คำ - ทายคำปาร์ตี้",
           "subtitle": "ทายคำบนหัว ใบ้ท่าทางกับเพื่อน"
-        },
-        "zh_Hans": {
-          "name": "你演我猜 - 比划猜词聚会游戏",
-          "subtitle": "团建派对必玩，2600 题海量题库"
-        },
-        "es": {
-          "name": "Charadas: Juego de la Frente",
-          "subtitle": "Mímica y juegos de fiesta"
-        },
-        "ko": {
-          "name": "몸으로 말해요 - 제스처 게임",
-          "subtitle": "스피드퀴즈 단어 맞추기 파티게임"
         }
       }
     },
@@ -366,7 +618,7 @@
       "appStoreId": "6755671037",
       "bundleId": "com.momoxie.meowwheel",
       "category": "tool",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/9e/1e/149e1e59-faa9-df77-6aba-21dd0173d981/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/6c/ef/fd6cef19-e884-eb66-b2ea-5167f555e5b7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "MeowWheel: Spin the Wheel",
@@ -388,81 +640,129 @@
           "name": "Miau-Glücksrad",
           "subtitle": "Die Katze entscheidet"
         },
+        "zh_Hant": {
+          "name": "喵轉盤 - 吃什麼・選擇障礙轉盤",
+          "subtitle": "抽籤抽獎決定輪盤，讓喵咪幫你選"
+        },
         "pl": {
           "name": "Miau Koło - Kot wybiera",
           "subtitle": "Niech kot wybierze"
         },
-        "hr": {
-          "name": "Mijau Kotač - Mačka bira",
-          "subtitle": "Neka mačka odabere"
-        },
-        "it": {
-          "name": "Ruota Miao - Decide il gatto",
-          "subtitle": "Il gatto sceglie per te"
-        },
-        "el": {
-          "name": "Τροχός Νιάου - Η γάτα διαλέγει",
-          "subtitle": "Άσε τη γάτα να διαλέξει"
-        },
-        "vi": {
-          "name": "Vòng Quay May Mắn - Mèo Chọn",
-          "subtitle": "Random bốc thăm, hôm nay ăn gì"
+        "fi": {
+          "name": "Miaupyörä - Kissa valitsee",
+          "subtitle": "Anna kissan valita"
         },
         "bn": {
           "name": "মিয়াও হুইল - বিড়াল বাছে",
           "subtitle": "বিড়াল বেছে নেবে"
         },
-        "da": {
-          "name": "Mjavhjulet - Katten vælger",
-          "subtitle": "Lad katten vælge"
+        "mr": {
+          "name": "म्याऊ चाक - मांजर ठरवते",
+          "subtitle": "मांजर तुमच्यासाठी निवडेल"
         },
-        "zh_Hant": {
-          "name": "喵轉盤 - 吃什麼・選擇障礙轉盤",
-          "subtitle": "抽籤抽獎決定輪盤，讓喵咪幫你選"
-        },
-        "sl": {
-          "name": "Mijav Kolo - Maček izbere",
-          "subtitle": "Naj izbere mačka"
-        },
-        "ja": {
-          "name": "ニャンルーレット - 抽選・くじ引き",
-          "subtitle": "何食べる？迷ったら猫が決める"
-        },
-        "id": {
-          "name": "Roda Meong - Kucing pilih",
-          "subtitle": "Biar kucing yang memilih"
-        },
-        "sk": {
-          "name": "Mňau Koleso - Mačka vyberie",
-          "subtitle": "Nech mačka vyberie"
-        },
-        "ar": {
-          "name": "عجلة مياو - القطة تقرر",
-          "subtitle": "دع القطة تختار لك"
+        "zh_Hans": {
+          "name": "喵转盘 - 抽奖转盘·吃什么决定器",
+          "subtitle": "选择困难症救星，随机抽签点名"
         },
         "uk": {
           "name": "Мяу-Рулетка - кіт обере",
           "subtitle": "Кіт обере за тебе"
         },
-        "sv": {
-          "name": "Mjauhjulet - Katten väljer",
-          "subtitle": "Låt katten välja"
+        "ms": {
+          "name": "Roda Meong - Kucing pilih",
+          "subtitle": "Biar kucing yang pilih"
         },
-        "tr": {
-          "name": "Miyav Çarkı - Kedi seçer",
-          "subtitle": "Kedi senin için seçsin"
+        "hi": {
+          "name": "म्याऊ व्हील - बिल्ली चुने",
+          "subtitle": "बिल्ली आपके लिए चुनेगी"
+        },
+        "gu": {
+          "name": "મ્યાઉં વ્હીલ - બિલાડી પસંદ",
+          "subtitle": "બિલાડી પસંદ કરશે"
+        },
+        "ko": {
+          "name": "냥룰렛 - 랜덤 돌림판·제비뽑기",
+          "subtitle": "점심 메뉴 뽑기, 고양이가 골라주는 룰렛"
+        },
+        "hu": {
+          "name": "Miau Kerék - A macska dönt",
+          "subtitle": "Döntsön a macska"
         },
         "cs": {
           "name": "Mňau Kolo - Kočka vybere",
           "subtitle": "Nech kočku vybrat"
         },
-        "mr": {
-          "name": "म्याऊ चाक - मांजर ठरवते",
-          "subtitle": "मांजर तुमच्यासाठी निवडेल"
+        "sv": {
+          "name": "Mjauhjulet - Katten väljer",
+          "subtitle": "Låt katten välja"
+        },
+        "pa": {
+          "name": "ਮਿਆਉਂ ਵ੍ਹੀਲ - ਬਿੱਲੀ ਚੁਣੇ",
+          "subtitle": "ਬਿੱਲੀ ਤੁਹਾਡੇ ਲਈ ਚੁਣੇਗੀ"
+        },
+        "ru": {
+          "name": "Мяу-Рулетка: колесо фортуны",
+          "subtitle": "Жребий, рандом и что поесть"
+        },
+        "nb": {
+          "name": "Mjauhjulet - Katten velger",
+          "subtitle": "La katten velge"
+        },
+        "nl": {
+          "name": "Miauwrad - De kat kiest",
+          "subtitle": "Laat de kat kiezen"
+        },
+        "ja": {
+          "name": "ニャンルーレット - 抽選・くじ引き",
+          "subtitle": "何食べる？迷ったら猫が決める"
+        },
+        "te": {
+          "name": "మ్యావ్ చక్రం - పిల్లి ఎంపిక",
+          "subtitle": "పిల్లి ఎంచుకుంటుంది"
         },
         "ro": {
           "name": "Roata Miau - Pisica alege",
           "subtitle": "Lasă pisica să aleagă"
+        },
+        "vi": {
+          "name": "Vòng Quay May Mắn - Mèo Chọn",
+          "subtitle": "Random bốc thăm, hôm nay ăn gì"
+        },
+        "da": {
+          "name": "Mjavhjulet - Katten vælger",
+          "subtitle": "Lad katten vælge"
+        },
+        "tr": {
+          "name": "Miyav Çarkı: Çark Çevirme",
+          "subtitle": "Karar çarkı, rastgele seçici"
+        },
+        "it": {
+          "name": "Ruota Miao: Ruota Decisioni",
+          "subtitle": "Sorteggio casuale, cosa mangio"
+        },
+        "ar": {
+          "name": "عجلة مياو - القطة تقرر",
+          "subtitle": "دع القطة تختار لك"
+        },
+        "el": {
+          "name": "Τροχός Νιάου - Η γάτα διαλέγει",
+          "subtitle": "Άσε τη γάτα να διαλέξει"
+        },
+        "sk": {
+          "name": "Mňau Koleso - Mačka vyberie",
+          "subtitle": "Nech mačka vyberie"
+        },
+        "he": {
+          "name": "גלגל מיאו - החתול בוחר",
+          "subtitle": "תן לחתול לבחור"
+        },
+        "sl": {
+          "name": "Mijav Kolo - Maček izbere",
+          "subtitle": "Naj izbere mačka"
+        },
+        "th": {
+          "name": "วงล้อเหมียว - หมุนวงล้อสุ่ม",
+          "subtitle": "จับฉลาก กินอะไรดี แมวช่วยเลือก"
         },
         "ta": {
           "name": "மியாவ் சக்கரம் - பூனை தேர்வு",
@@ -472,61 +772,13 @@
           "name": "میاؤ وہیل - بلی چنے گی",
           "subtitle": "بلی آپ کے لیے چنے گی"
         },
-        "he": {
-          "name": "גלגל מיאו - החתול בוחר",
-          "subtitle": "תן לחתול לבחור"
-        },
-        "hi": {
-          "name": "म्याऊ व्हील - बिल्ली चुने",
-          "subtitle": "बिल्ली आपके लिए चुनेगी"
-        },
-        "ms": {
+        "id": {
           "name": "Roda Meong - Kucing pilih",
-          "subtitle": "Biar kucing yang pilih"
+          "subtitle": "Biar kucing yang memilih"
         },
-        "zh_Hans": {
-          "name": "喵转盘 - 抽奖转盘·吃什么决定器",
-          "subtitle": "选择困难症救星，随机抽签点名"
-        },
-        "nl": {
-          "name": "Miauwrad - De kat kiest",
-          "subtitle": "Laat de kat kiezen"
-        },
-        "ru": {
-          "name": "Мяу-Рулетка - кот решит",
-          "subtitle": "Кот решит за тебя"
-        },
-        "ko": {
-          "name": "냥룰렛 - 결정장애 도우미",
-          "subtitle": "고양이가 골라주는 룰렛"
-        },
-        "th": {
-          "name": "วงล้อเหมียว - หมุนวงล้อสุ่ม",
-          "subtitle": "จับฉลาก กินอะไรดี แมวช่วยเลือก"
-        },
-        "te": {
-          "name": "మ్యావ్ చక్రం - పిల్లి ఎంపిక",
-          "subtitle": "పిల్లి ఎంచుకుంటుంది"
-        },
-        "pa": {
-          "name": "ਮਿਆਉਂ ਵ੍ਹੀਲ - ਬਿੱਲੀ ਚੁਣੇ",
-          "subtitle": "ਬਿੱਲੀ ਤੁਹਾਡੇ ਲਈ ਚੁਣੇਗੀ"
-        },
-        "fi": {
-          "name": "Miaupyörä - Kissa valitsee",
-          "subtitle": "Anna kissan valita"
-        },
-        "gu": {
-          "name": "મ્યાઉં વ્હીલ - બિલાડી પસંદ",
-          "subtitle": "બિલાડી પસંદ કરશે"
-        },
-        "nb": {
-          "name": "Mjauhjulet - Katten velger",
-          "subtitle": "La katten velge"
-        },
-        "hu": {
-          "name": "Miau Kerék - A macska dönt",
-          "subtitle": "Döntsön a macska"
+        "hr": {
+          "name": "Mijau Kotač - Mačka bira",
+          "subtitle": "Neka mačka odabere"
         }
       }
     },
@@ -534,151 +786,151 @@
       "appStoreId": "6755509268",
       "bundleId": "com.ms0517833.syncmirror",
       "category": "tool",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/8b/31/008b3119-2c68-21b9-b126-8db019d50288/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/71/bf/da71bf5e-4658-5fc7-6fff-220a87e2b60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "SyncMirror: Dance Practice",
-          "subtitle": "Mirror Kpop Videos in Slow Mo"
+          "subtitle": "Mirror & Slow Mo Choreography"
         },
         "es": {
-          "name": "SyncMirror: Baile y Práctica",
-          "subtitle": "Baile en espejo y cámara lenta"
+          "name": "SyncMirror: Baile en Espejo",
+          "subtitle": "Vídeo espejo y cámara lenta"
         },
         "fr": {
-          "name": "SyncMirror : Danse & Pratique",
-          "subtitle": "Danse en miroir et au ralenti"
+          "name": "SyncMirror : Danse en Miroir",
+          "subtitle": "Vidéo miroir, ralenti, boucle"
         },
         "pt": {
           "name": "SyncMirror: Aprenda a Dançar",
           "subtitle": "Espelhar vídeo e câmera lenta"
         },
         "de": {
-          "name": "SyncMirror: Tanz & Training",
-          "subtitle": "Tanzen lernen mit Zeitlupe"
-        },
-        "hi": {
-          "name": "SyncMirror: डांस प्रैक्टिस",
-          "subtitle": "डांस मिरर वीडियो और स्लो मोशन"
-        },
-        "hu": {
-          "name": "SyncMirror: Tánc és gyakorlás",
-          "subtitle": "K-pop tánc: tükör és lassítás"
-        },
-        "zh_Hant": {
-          "name": "SyncMirror Player - 練舞神器",
-          "subtitle": "K-pop 翻跳必備・鏡像慢速跳舞練習"
-        },
-        "ko": {
-          "name": "SyncMirror: 댄스 연습·좌우반전 거울",
-          "subtitle": "안무 카피·구간반복·느리게·배속 재생"
-        },
-        "ca": {
-          "name": "SyncMirror: Dansa i Assaig",
-          "subtitle": "Ball K-pop: mirall i lent"
-        },
-        "it": {
-          "name": "SyncMirror: Danza e Pratica",
-          "subtitle": "Specchio e rallentatore video"
-        },
-        "vi": {
-          "name": "SyncMirror: Gương tập nhảy",
-          "subtitle": "Tua chậm video kpop, lặp AB"
-        },
-        "sl": {
-          "name": "SyncMirror: Ples in vadba",
-          "subtitle": "Zrcalo in upočasnitev videa"
-        },
-        "he": {
-          "name": "SyncMirror: תרגול ריקוד",
-          "subtitle": "ריקוד K-pop: מראה והילוך איטי"
-        },
-        "ar": {
-          "name": "SyncMirror: تدرّب على الرقص",
-          "subtitle": "رقص كيبوب: مرآة وحركة بطيئة"
-        },
-        "bn": {
-          "name": "SyncMirror: নাচের অনুশীলন",
-          "subtitle": "কে-পপ নাচ: মিরর ও স্লো মোশন"
-        },
-        "th": {
-          "name": "SyncMirror: ฝึกเต้น กระจกเงา",
-          "subtitle": "kpop สโลว์วิดีโอ วนซ้ำ AB"
-        },
-        "fi": {
-          "name": "SyncMirror: Tanssi & Treeni",
-          "subtitle": "Tanssi: peilikuva ja hidastus"
-        },
-        "nb": {
-          "name": "SyncMirror: Dans & Trening",
-          "subtitle": "Dans med speil og sakte film"
-        },
-        "ru": {
-          "name": "SyncMirror: танцы и разбор",
-          "subtitle": "Зеркало и замедление видео"
-        },
-        "sv": {
-          "name": "SyncMirror: Dans & Träning",
-          "subtitle": "Spegelvänd video & slow motion"
-        },
-        "da": {
-          "name": "SyncMirror: Dans & Træning",
-          "subtitle": "Dans: spejlvend og slowmotion"
-        },
-        "ta": {
-          "name": "SyncMirror: நடனப் பயிற்சி",
-          "subtitle": "K-pop நடனம்: மிரர், ஸ்லோ மோஷன்"
-        },
-        "pl": {
-          "name": "SyncMirror: taniec i trening",
-          "subtitle": "Lustrzane odbicie i zwolnienie"
-        },
-        "id": {
-          "name": "SyncMirror: Latihan Dance Kpop",
-          "subtitle": "Video cermin, perlambat & loop"
-        },
-        "ja": {
-          "name": "SyncMirror：ダンス練習・反転ミラー動画",
-          "subtitle": "振り付けをスロー再生・ABループ・倍速で"
-        },
-        "nl": {
-          "name": "SyncMirror: Dans Oefenen",
-          "subtitle": "Dans: spiegelen & slow motion"
-        },
-        "uk": {
-          "name": "SyncMirror: танці й розбір",
-          "subtitle": "Дзеркало та сповільнення відео"
-        },
-        "el": {
-          "name": "SyncMirror: Χορός & Εξάσκηση",
-          "subtitle": "Χορός: καθρέφτης, αργή κίνηση"
-        },
-        "hr": {
-          "name": "SyncMirror: Ples i vježbanje",
-          "subtitle": "K-pop ples: zrcalo i usporeno"
+          "name": "SyncMirror: Tanzen im Spiegel",
+          "subtitle": "Video spiegeln, Zeitlupe, Loop"
         },
         "ro": {
           "name": "SyncMirror: Dans și Repetiții",
           "subtitle": "Oglindă și încetinire video"
         },
-        "sk": {
-          "name": "SyncMirror: Tanec a tréning",
-          "subtitle": "Zrkadlo a spomalenie videa"
+        "ta": {
+          "name": "SyncMirror: நடனப் பயிற்சி",
+          "subtitle": "K-pop நடனம்: மிரர், ஸ்லோ மோஷன்"
         },
-        "tr": {
-          "name": "SyncMirror: Dans ve Çalışma",
-          "subtitle": "Kpop dans: ayna ve ağır çekim"
+        "ca": {
+          "name": "SyncMirror: Dansa i Assaig",
+          "subtitle": "Ball K-pop: mirall i lent"
+        },
+        "sv": {
+          "name": "SyncMirror: Dans & Träning",
+          "subtitle": "Spegelvänd video & slow motion"
+        },
+        "pl": {
+          "name": "SyncMirror: taniec i trening",
+          "subtitle": "Lustrzane odbicie i zwolnienie"
         },
         "ms": {
           "name": "SyncMirror: Kpop Dance Cover",
           "subtitle": "Mod cermin, slow mo & loop A-B"
         },
+        "tr": {
+          "name": "SyncMirror: Dans Öğren & Ayna",
+          "subtitle": "Kpop, ağır çekim video, tekrar"
+        },
+        "sl": {
+          "name": "SyncMirror: Ples in vadba",
+          "subtitle": "Zrcalo in upočasnitev videa"
+        },
+        "da": {
+          "name": "SyncMirror: Dans & Træning",
+          "subtitle": "Dans: spejlvend og slowmotion"
+        },
+        "bn": {
+          "name": "SyncMirror: নাচের অনুশীলন",
+          "subtitle": "কে-পপ নাচ: মিরর ও স্লো মোশন"
+        },
+        "ar": {
+          "name": "SyncMirror: تعلم الرقص بالمرآة",
+          "subtitle": "رقص كيبوب: مرآة وحركة بطيئة"
+        },
+        "nl": {
+          "name": "SyncMirror: Dans Oefenen",
+          "subtitle": "Dans: spiegelen & slow motion"
+        },
+        "el": {
+          "name": "SyncMirror: Χορός & Εξάσκηση",
+          "subtitle": "Χορός: καθρέφτης, αργή κίνηση"
+        },
+        "he": {
+          "name": "SyncMirror: תרגול ריקוד",
+          "subtitle": "ריקוד K-pop: מראה והילוך איטי"
+        },
+        "fi": {
+          "name": "SyncMirror: Tanssi & Treeni",
+          "subtitle": "Tanssi: peilikuva ja hidastus"
+        },
+        "ja": {
+          "name": "SyncMirror：ダンス練習・反転ミラー動画",
+          "subtitle": "振り付けをスロー再生・ABループ・倍速で"
+        },
         "cs": {
           "name": "SyncMirror: Tanec a trénink",
           "subtitle": "Tanec: zrcadlo a zpomalení"
         },
+        "it": {
+          "name": "SyncMirror: Danza e Pratica",
+          "subtitle": "Video specchio e rallentatore"
+        },
+        "id": {
+          "name": "SyncMirror: Latihan Dance Kpop",
+          "subtitle": "Video cermin, perlambat & loop"
+        },
+        "vi": {
+          "name": "SyncMirror: Gương tập nhảy",
+          "subtitle": "Tua chậm video kpop, lặp AB"
+        },
+        "ru": {
+          "name": "SyncMirror: танцы и разбор",
+          "subtitle": "Зеркало и замедление видео"
+        },
+        "uk": {
+          "name": "SyncMirror: танці й розбір",
+          "subtitle": "Дзеркало та сповільнення відео"
+        },
+        "hr": {
+          "name": "SyncMirror: Ples i vježbanje",
+          "subtitle": "K-pop ples: zrcalo i usporeno"
+        },
+        "sk": {
+          "name": "SyncMirror: Tanec a tréning",
+          "subtitle": "Zrkadlo a spomalenie videa"
+        },
+        "hi": {
+          "name": "SyncMirror: डांस प्रैक्टिस",
+          "subtitle": "डांस मिरर वीडियो और स्लो मोशन"
+        },
         "te": {
           "name": "SyncMirror: డ్యాన్స్ సాధన",
           "subtitle": "డ్యాన్స్: మిర్రర్, స్లో మోషన్"
+        },
+        "th": {
+          "name": "SyncMirror: ฝึกเต้น กระจกเงา",
+          "subtitle": "kpop สโลว์วิดีโอ วนซ้ำ AB"
+        },
+        "hu": {
+          "name": "SyncMirror: Tánc és gyakorlás",
+          "subtitle": "K-pop tánc: tükör és lassítás"
+        },
+        "nb": {
+          "name": "SyncMirror: Dans & Trening",
+          "subtitle": "Dans med speil og sakte film"
+        },
+        "ko": {
+          "name": "SyncMirror: 댄스 연습·좌우반전 거울",
+          "subtitle": "안무 카피·구간반복·느리게·배속 재생"
+        },
+        "zh_Hant": {
+          "name": "SyncMirror Player - 練舞神器",
+          "subtitle": "K-pop 翻跳必備・鏡像慢速跳舞練習"
         },
         "zh_Hans": {
           "name": "SyncMirror Player - 练舞神器",
@@ -690,11 +942,11 @@
       "appStoreId": "6816571408",
       "bundleId": "com.momoxie.cleaner",
       "category": "tool",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/92/85/619285a9-021a-592a-35ba-026d6ea35b30/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/a5/11/01a5116f-c62e-2a7c-6611-c25a3a060aa7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "Cleaner: Free Up Photo Storage",
-          "subtitle": "Delete Duplicate Pics & Videos"
+          "subtitle": "Declutter Camera Roll & Videos"
         },
         "es": {
           "name": "Cleaner: Borrar fotos y vídeos",
@@ -712,81 +964,133 @@
           "name": "Cleaner: Foto & Video löschen",
           "subtitle": "Doppelte & ähnliche Fotos"
         },
-        "ja": {
-          "name": "Cleaner 写真整理 - 重複・類似写真の削除",
-          "subtitle": "容量不足を解消、空き容量を増やす"
-        },
-        "uk": {
-          "name": "Cleaner: Очищення фото й відео",
-          "subtitle": "Видалити дублікати та схожі"
-        },
-        "it": {
-          "name": "Cleaner: Pulizia foto e video",
-          "subtitle": "Foto e video doppi o simili"
-        },
-        "zh_Hans": {
-          "name": "Cleaner 相册清理 - 照片清理",
-          "subtitle": "删除重复相似照片，释放手机内存空间"
-        },
-        "id": {
-          "name": "Cleaner: Hapus Foto & Video",
-          "subtitle": "Pembersih Foto Duplikat"
-        },
-        "tr": {
-          "name": "Cleaner: Fotoğraf Temizleme",
-          "subtitle": "Depolama Alanı & Kopya Silme"
-        },
-        "nl": {
-          "name": "Cleaner: Foto & video opruimen",
-          "subtitle": "Dubbele & vergelijkbare foto's"
-        },
         "th": {
           "name": "Cleaner: ลบรูปซ้ำ ล้างเครื่อง",
           "subtitle": "ลบรูปและวิดีโอซ้ำหรือคล้ายกัน"
         },
-        "sv": {
-          "name": "Cleaner: Rensa bilder & video",
-          "subtitle": "Dubbletter & liknande bilder"
-        },
-        "nb": {
-          "name": "Cleaner: Rydd bilder og video",
-          "subtitle": "Duplikater og lignende bilder"
-        },
-        "ko": {
-          "name": "Cleaner: 사진 정리, 중복·유사 사진 삭제",
-          "subtitle": "저장공간 확보 · 아이폰 용량 정리"
+        "bn": {
+          "name": "Cleaner: ফোন স্টোরেজ ক্লিনার",
+          "subtitle": "ছবি গোছান, জায়গা খালি করুন"
         },
         "ar": {
           "name": "Cleaner: تنظيف الصور والفيديو",
           "subtitle": "حذف الصور المكررة وتوفير مساحة"
         },
-        "pl": {
-          "name": "Cleaner: Czyszczenie zdjęć",
-          "subtitle": "Duplikaty i podobne zdjęcia"
+        "el": {
+          "name": "Cleaner Καθαρισμός Φωτογραφιών",
+          "subtitle": "Διπλές & παρόμοιες φωτογραφίες"
         },
-        "da": {
-          "name": "Cleaner: Ryd op i foto & video",
-          "subtitle": "Dubletter & lignende billeder"
+        "zh_Hant": {
+          "name": "Cleaner 照片清理 - 儲存空間清理",
+          "subtitle": "照片斷捨離｜刪除重複照片、釋放空間｜一次買斷"
         },
         "he": {
           "name": "Cleaner: ניקוי תמונות וסרטונים",
           "subtitle": "מחיקת תמונות כפולות ודומות"
         },
-        "vi": {
-          "name": "Cleaner: Dọn dẹp ảnh & video",
-          "subtitle": "Xoá ảnh trùng lặp, dọn bộ nhớ"
+        "hr": {
+          "name": "Cleaner: Čistač fotografija",
+          "subtitle": "Duplikati i slične slike"
+        },
+        "ko": {
+          "name": "Cleaner: 사진 정리, 중복·유사 사진 삭제",
+          "subtitle": "저장공간 확보 · 아이폰 용량 정리"
+        },
+        "zh_Hans": {
+          "name": "Cleaner 相册清理 - 照片清理",
+          "subtitle": "照片断舍离・删除重复相似照片・一次买断"
+        },
+        "nl": {
+          "name": "Cleaner: Foto & video opruimen",
+          "subtitle": "Dubbele & vergelijkbare foto's"
+        },
+        "ro": {
+          "name": "Cleaner: Curățare de poze",
+          "subtitle": "Poze duplicate, spațiu liber"
+        },
+        "pl": {
+          "name": "Cleaner: Czyszczenie zdjęć",
+          "subtitle": "Duplikaty i podobne zdjęcia"
+        },
+        "uk": {
+          "name": "Cleaner: Очищення фото й відео",
+          "subtitle": "Видалити дублікати та схожі"
+        },
+        "tr": {
+          "name": "Cleaner: Fotoğraf Temizleme",
+          "subtitle": "Depolama Alanı & Kopya Silme"
+        },
+        "hi": {
+          "name": "Cleaner: फोटो स्टोरेज क्लीनर",
+          "subtitle": "डुप्लिकेट फोटो हटाएं, जगह पाएं"
+        },
+        "sl": {
+          "name": "Cleaner: Čistilec fotografij",
+          "subtitle": "Podvojene slike in prostor"
+        },
+        "hu": {
+          "name": "Cleaner: Képek törlése",
+          "subtitle": "Tárhely tisztító, dupla fotók"
         },
         "ms": {
           "name": "Cleaner: Padam Foto & Video",
           "subtitle": "Pembersih Foto Pendua & Serupa"
         },
+        "da": {
+          "name": "Cleaner: Ryd op i foto & video",
+          "subtitle": "Dubletter & lignende billeder"
+        },
+        "vi": {
+          "name": "Cleaner: Dọn dẹp ảnh & video",
+          "subtitle": "Xoá ảnh trùng lặp, dọn bộ nhớ"
+        },
+        "cs": {
+          "name": "Cleaner: Čistič galerie",
+          "subtitle": "Duplicitní a podobné fotky"
+        },
+        "ta": {
+          "name": "Cleaner: போட்டோ சுத்தம்",
+          "subtitle": "நகல் படங்கள், ஸ்டோரேஜ் இடம்"
+        },
+        "te": {
+          "name": "Cleaner: ఫోటో స్టోరేజ్ క్లీనర్",
+          "subtitle": "డూప్లికేట్ ఫోటోలు, స్టోరేజ్"
+        },
+        "id": {
+          "name": "Cleaner: Hapus Foto & Video",
+          "subtitle": "Pembersih Foto Duplikat"
+        },
         "ru": {
           "name": "Cleaner: Очистка фото и видео",
           "subtitle": "Удалить дубликаты и похожие"
         },
-        "zh_Hant": {
-          "name": "Cleaner 照片清理 - 儲存空間清理",
-          "subtitle": "刪除重複與相似照片，釋放手機容量｜買斷免訂閱"
+        "nb": {
+          "name": "Cleaner: Rydd bilder og video",
+          "subtitle": "Duplikater og lignende bilder"
+        },
+        "ca": {
+          "name": "Cleaner: Neteja la Galeria",
+          "subtitle": "Fotos duplicades i similars"
+        },
+        "sk": {
+          "name": "Cleaner: Čistič fotiek",
+          "subtitle": "Úložisko, duplicitné fotky"
+        },
+        "ja": {
+          "name": "Cleaner 写真整理 - 重複・類似写真の削除",
+          "subtitle": "写真の断捨離で空き容量を増やす・買い切り"
+        },
+        "fi": {
+          "name": "Cleaner: Kuvien puhdistus",
+          "subtitle": "Vapauta tallennustilaa"
+        },
+        "it": {
+          "name": "Cleaner: Pulizia foto e video",
+          "subtitle": "Foto e video doppi o simili"
+        },
+        "sv": {
+          "name": "Cleaner: Rensa bilder & video",
+          "subtitle": "Dubbletter & liknande bilder"
         }
       }
     },
@@ -794,155 +1098,155 @@
       "appStoreId": "6827450635",
       "bundleId": "com.momoxie.quickkey",
       "category": "tool",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/1e/e2/e11ee28f-1da0-adb2-072a-6ba6ea2eb897/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/90/b3/6790b3a5-0b4f-4545-8b6a-51e299738310/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "QuickKey: Copy Paste Keyboard",
-          "subtitle": "Text Expander, Kaomoji & Fonts"
+          "subtitle": "Kaomoji, Fancy Fonts & Calc"
         },
         "es": {
-          "name": "QuickKey: Teclado de frases",
-          "subtitle": "Respuestas rápidas y kaomoji"
+          "name": "QuickKey: Copiar y Pegar",
+          "subtitle": "Letras bonitas y kaomoji"
         },
         "fr": {
-          "name": "QuickKey : Clavier de phrases",
-          "subtitle": "Réponses rapides et kaomoji"
+          "name": "QuickKey : Copier Coller",
+          "subtitle": "Écriture stylée et kaomoji"
         },
         "pt": {
-          "name": "QuickKey: Teclado de Frases",
-          "subtitle": "Respostas prontas e kaomoji"
+          "name": "QuickKey: Copiar e Colar",
+          "subtitle": "Letras diferentes e kaomoji"
         },
         "de": {
-          "name": "QuickKey: Textbausteine",
-          "subtitle": "Textvorlagen-Tastatur, Kaomoji"
+          "name": "QuickKey: Zwischenablage",
+          "subtitle": "Schöne Schrift & Kaomoji"
         },
-        "bn": {
-          "name": "QuickKey: কুইক রিপ্লাই কিবোর্ড",
-          "subtitle": "Quick reply, stylish fonts"
-        },
-        "hu": {
-          "name": "QuickKey: Gyors válaszok",
-          "subtitle": "Sablonok, kaomoji, betűtípusok"
-        },
-        "da": {
-          "name": "QuickKey: Hurtige svar",
-          "subtitle": "Tekstskabeloner og kaomoji"
-        },
-        "sk": {
-          "name": "QuickKey: Rýchle odpovede",
-          "subtitle": "Šablóny, frázy, kaomoji, fonty"
-        },
-        "hi": {
-          "name": "QuickKey: क्विक रिप्लाई",
-          "subtitle": "Quick reply, stylish fonts"
+        "cs": {
+          "name": "QuickKey: Kopírovat a vložit",
+          "subtitle": "Klávesnice, kaomoji a fonty"
         },
         "hr": {
-          "name": "QuickKey: Brzi odgovori",
-          "subtitle": "Predlošci, fraze i kaomoji"
+          "name": "QuickKey: Kopiraj i zalijepi",
+          "subtitle": "Tipkovnica, kaomoji i fontovi"
         },
-        "ro": {
-          "name": "QuickKey: Răspunsuri rapide",
-          "subtitle": "Șabloane, fraze, kaomoji"
-        },
-        "ko": {
-          "name": "QuickKey - 상용구·복붙 키보드",
-          "subtitle": "자주 쓰는 문구·이모티콘·특수폰트"
-        },
-        "vi": {
-          "name": "QuickKey: Bàn phím câu mẫu",
-          "subtitle": "Trả lời nhanh, kaomoji, font"
-        },
-        "ru": {
-          "name": "QuickKey: Быстрые ответы",
-          "subtitle": "Заготовки, каомодзи, шрифты"
-        },
-        "ms": {
-          "name": "QuickKey: Papan Kekunci Frasa",
-          "subtitle": "Balas pantas, kaomoji & fon"
-        },
-        "pl": {
-          "name": "QuickKey: Klawiatura szablonów",
-          "subtitle": "Szybkie odpowiedzi i kaomoji"
-        },
-        "sl": {
-          "name": "QuickKey: Hitri odgovori",
-          "subtitle": "Predloge, fraze in kaomoji"
+        "sk": {
+          "name": "QuickKey: Kopírovať a vložiť",
+          "subtitle": "Klávesnica, kaomoji a fonty"
         },
         "id": {
-          "name": "QuickKey: Keyboard Template",
-          "subtitle": "Balas cepat, kaomoji & font"
+          "name": "QuickKey: Keyboard Copy Paste",
+          "subtitle": "Kaomoji, font keren & simbol"
         },
-        "uk": {
-          "name": "QuickKey: Швидкі відповіді",
-          "subtitle": "Заготовки, каомодзі, шрифти"
+        "ms": {
+          "name": "QuickKey: Papan Kekunci Copy",
+          "subtitle": "Kaomoji, fon cantik & simbol"
         },
-        "zh_Hans": {
-          "name": "快捷键盘－常用语、颜文字、字体",
-          "subtitle": "常用文字一键输入"
+        "hu": {
+          "name": "QuickKey: Másolás beillesztés",
+          "subtitle": "Billentyűzet, kaomoji, betűk"
         },
-        "tr": {
-          "name": "QuickKey: Hazır Mesaj Klavyesi",
-          "subtitle": "Hızlı yanıt, kaomoji ve yazı"
+        "da": {
+          "name": "QuickKey: Kopier og indsæt",
+          "subtitle": "Tastatur, kaomoji og fonte"
         },
-        "el": {
-          "name": "QuickKey: Γρήγορες απαντήσεις",
-          "subtitle": "Έτοιμα κείμενα και kaomoji"
-        },
-        "ca": {
-          "name": "QuickKey: Respostes ràpides",
-          "subtitle": "Plantilles, kaomoji i lletres"
-        },
-        "th": {
-          "name": "QuickKey: คีย์บอร์ดข้อความด่วน",
-          "subtitle": "ตอบไว คาโอโมจิ ฟอนต์สวย"
+        "pl": {
+          "name": "QuickKey: Kopiuj i wklej",
+          "subtitle": "Klawiatura, kaomoji, czcionki"
         },
         "nb": {
-          "name": "QuickKey: Hurtigsvar",
-          "subtitle": "Tekstmaler, kaomoji og fonter"
-        },
-        "ar": {
-          "name": "QuickKey: ردود سريعة",
-          "subtitle": "نسخ لصق، رموز، زخرفة، كاوموجي"
+          "name": "QuickKey: Kopier og lim inn",
+          "subtitle": "Tastatur, kaomoji og fonter"
         },
         "ja": {
           "name": "QuickKey - 定型文キーボード",
-          "subtitle": "定型文・顔文字・特殊文字を一発入力"
+          "subtitle": "コピペ・顔文字・電卓をワンタップ"
         },
-        "cs": {
-          "name": "QuickKey: Rychlé odpovědi",
-          "subtitle": "Šablony, fráze, kaomoji, fonty"
+        "ta": {
+          "name": "QuickKey: Copy Paste Keyboard",
+          "subtitle": "Kaomoji, stylish fonts, calc"
         },
-        "te": {
-          "name": "QuickKey: క్విక్ రిప్లై",
-          "subtitle": "Quick reply, stylish fonts"
+        "tr": {
+          "name": "QuickKey: Kopyala Yapıştır",
+          "subtitle": "Klavye, kaomoji ve süslü yazı"
         },
-        "sv": {
-          "name": "QuickKey: Snabbsvar & fraser",
-          "subtitle": "Mallar, kaomoji och typsnitt"
+        "nl": {
+          "name": "QuickKey: Kopiëren en plakken",
+          "subtitle": "Toetsenbord, kaomoji & letters"
+        },
+        "ru": {
+          "name": "QuickKey: Клавиатура и шрифты",
+          "subtitle": "Каомодзи, смайлики, символы"
+        },
+        "ro": {
+          "name": "QuickKey: Copiere și lipire",
+          "subtitle": "Tastatură, kaomoji și fonturi"
+        },
+        "bn": {
+          "name": "QuickKey: Copy Paste Keyboard",
+          "subtitle": "Kaomoji, stylish fonts, calc"
+        },
+        "hi": {
+          "name": "QuickKey: Copy Paste Keyboard",
+          "subtitle": "Kaomoji, stylish fonts, calc"
+        },
+        "ar": {
+          "name": "QuickKey: كيبورد نسخ ولصق",
+          "subtitle": "زخرفة خطوط، رموز، كاوموجي"
         },
         "zh_Hant": {
           "name": "快捷鍵盤－複製貼上、顏文字",
-          "subtitle": "常用句一點就輸入、特殊字體符號"
+          "subtitle": "計算機鍵盤、可愛符號、特殊字體"
         },
-        "it": {
-          "name": "QuickKey: Tastiera di frasi",
-          "subtitle": "Risposte rapide e kaomoji"
+        "el": {
+          "name": "QuickKey: Αντιγραφή επικόλληση",
+          "subtitle": "Πληκτρολόγιο, kaomoji, fonts"
         },
-        "nl": {
-          "name": "QuickKey - Snelle antwoorden",
-          "subtitle": "Sjablonen, kaomoji & letters"
+        "th": {
+          "name": "QuickKey: คีย์บอร์ดคัดลอก",
+          "subtitle": "ฟอนต์ อักษรพิเศษ คาโอโมจิ"
+        },
+        "sl": {
+          "name": "QuickKey: Kopiraj in prilepi",
+          "subtitle": "Tipkovnica, kaomoji in pisave"
         },
         "he": {
-          "name": "QuickKey: תשובות מהירות",
-          "subtitle": "ביטויים, קאומוג'י וגופנים"
+          "name": "QuickKey: מקלדת העתק הדבק",
+          "subtitle": "קאומוג'י, גופנים וסמלים"
         },
-        "ta": {
-          "name": "QuickKey: குயிக் ரிப்ளை",
-          "subtitle": "Quick reply, stylish fonts"
+        "sv": {
+          "name": "QuickKey: Kopiera & klistra in",
+          "subtitle": "Tangentbord, kaomoji, typsnitt"
+        },
+        "uk": {
+          "name": "QuickKey: Копіювати й вставити",
+          "subtitle": "Клавіатура, каомодзі, шрифти"
+        },
+        "ca": {
+          "name": "QuickKey: Copiar i enganxar",
+          "subtitle": "Lletres boniques i kaomoji"
+        },
+        "ko": {
+          "name": "QuickKey - 복붙·특수문자 키보드",
+          "subtitle": "카오모지·계산기·자주 쓰는 문구"
+        },
+        "it": {
+          "name": "QuickKey: Copia e Incolla",
+          "subtitle": "Scritte particolari e kaomoji"
         },
         "fi": {
-          "name": "QuickKey: Pikavastaukset",
-          "subtitle": "Tekstipohjat, kaomojit, fontit"
+          "name": "QuickKey: Kopioi ja liitä",
+          "subtitle": "Näppäimistö, kaomojit, fontit"
+        },
+        "zh_Hans": {
+          "name": "快捷键盘－复制粘贴、颜文字",
+          "subtitle": "计算器键盘、特殊字体、常用语"
+        },
+        "te": {
+          "name": "QuickKey: Copy Paste Keyboard",
+          "subtitle": "Kaomoji, stylish fonts, calc"
+        },
+        "vi": {
+          "name": "QuickKey: Bàn phím Copy Paste",
+          "subtitle": "Kí tự đặc biệt, kaomoji, font"
         }
       }
     },
@@ -950,7 +1254,7 @@
       "appStoreId": "6804235907",
       "bundleId": "com.momoxie.novelReader",
       "category": "tool",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/70/91/d07091c8-cf59-ea2a-fd0c-cedafc6f7c69/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/a1/ea/a6a1ea7c-c89f-bdad-7984-d3141e588d27/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "SoftPage: EPUB & TXT Reader",
@@ -972,9 +1276,17 @@
           "name": "SoftPage: EPUB- & TXT-Reader",
           "subtitle": "Romane lesen – ohne Werbung"
         },
+        "zh_Hans": {
+          "name": "SoftPage: 本地TXT小说阅读器",
+          "subtitle": "EPUB电子书 无广告 离线看书"
+        },
+        "th": {
+          "name": "SoftPage: อ่านนิยาย EPUB TXT",
+          "subtitle": "อีบุ๊ค ออฟไลน์ ไม่มีโฆษณา"
+        },
         "zh_Hant": {
-          "name": "SoftPage: 小說閱讀器 EPUB TXT",
-          "subtitle": "電子書・輕小說 無廣告 離線看書"
+          "name": "SoftPage 小說閱讀器 - EPUB TXT",
+          "subtitle": "簡轉繁・無廣告・離線看電子書"
         },
         "nl": {
           "name": "SoftPage: EPUB- en TXT-lezer",
@@ -984,37 +1296,185 @@
           "name": "SoftPage: 小説・EPUBリーダー",
           "subtitle": "TXTも電子書籍も広告なしで快適に"
         },
-        "vi": {
-          "name": "SoftPage: Đọc truyện EPUB TXT",
-          "subtitle": "Ebook offline, không quảng cáo"
+        "id": {
+          "name": "SoftPage: Baca Novel EPUB TXT",
+          "subtitle": "Ebook offline, tanpa iklan"
         },
         "it": {
           "name": "SoftPage: Lettore EPUB e TXT",
           "subtitle": "Leggere libri e romanzi"
         },
-        "zh_Hans": {
-          "name": "SoftPage: 本地TXT小说阅读器",
-          "subtitle": "EPUB电子书 无广告 离线看书"
-        },
-        "tr": {
-          "name": "SoftPage: EPUB ve TXT Okuyucu",
-          "subtitle": "E-kitap ve roman, reklamsız"
-        },
-        "th": {
-          "name": "SoftPage: อ่านนิยาย EPUB TXT",
-          "subtitle": "อีบุ๊ค ออฟไลน์ ไม่มีโฆษณา"
-        },
-        "ko": {
-          "name": "SoftPage: 소설 뷰어·EPUB 리더",
-          "subtitle": "TXT 전자책 오프라인, 광고 없음"
+        "vi": {
+          "name": "SoftPage: Đọc truyện EPUB TXT",
+          "subtitle": "Ebook offline, không quảng cáo"
         },
         "pl": {
           "name": "SoftPage: Czytnik EPUB i TXT",
           "subtitle": "Książki i ebooki bez reklam"
         },
+        "ko": {
+          "name": "SoftPage: 소설 뷰어·EPUB 리더",
+          "subtitle": "TXT 전자책 오프라인, 광고 없음"
+        },
+        "tr": {
+          "name": "SoftPage: EPUB ve TXT Okuyucu",
+          "subtitle": "E-kitap ve roman, reklamsız"
+        }
+      }
+    },
+    {
+      "appStoreId": "6837899324",
+      "bundleId": "com.momoxie.marquee",
+      "category": "tool",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/69/2e/8e692ed1-7c99-0ceb-f1b4-2d9e684f39a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "i18n": {
+        "en": {
+          "name": "LED Banner: Marquee Sign",
+          "subtitle": "Scrolling Text for Concerts"
+        },
+        "es": {
+          "name": "Cartel Luminoso LED: Letrero",
+          "subtitle": "Texto en movimiento y neón"
+        },
+        "fr": {
+          "name": "LED Banner - Panneau Défilant",
+          "subtitle": "Texte lumineux pour concerts"
+        },
+        "pt": {
+          "name": "Texto Rolante: Letreiro LED",
+          "subtitle": "Letreiro digital para shows"
+        },
+        "de": {
+          "name": "Laufschrift - LED Banner",
+          "subtitle": "Leuchtschrift für Konzerte"
+        },
+        "sk": {
+          "name": "Bežiaci Text - LED Banner",
+          "subtitle": "Svietiaci nápis na koncerty"
+        },
+        "sl": {
+          "name": "LED Banner - Tekoči Napis",
+          "subtitle": "Svetleč neon napis za koncerte"
+        },
+        "ta": {
+          "name": "LED Banner: Scrolling Text",
+          "subtitle": "கச்சேரிக்கு ஒளிரும் LED பலகை"
+        },
+        "ro": {
+          "name": "Text Derulant - LED Banner",
+          "subtitle": "LED Scroller pentru concerte"
+        },
+        "fi": {
+          "name": "LED Banner - Juokseva Teksti",
+          "subtitle": "Hehkuva valokyltti keikoille"
+        },
+        "cs": {
+          "name": "Běžící Text - LED Banner",
+          "subtitle": "Světelný nápis na koncerty"
+        },
+        "el": {
+          "name": "Κυλιόμενο Κείμενο - LED Banner",
+          "subtitle": "LED Scroller για συναυλίες"
+        },
+        "bn": {
+          "name": "LED Banner: Scrolling Text",
+          "subtitle": "কনসার্টের জন্য LED বোর্ড"
+        },
+        "hu": {
+          "name": "LED Banner - Futó Szöveg",
+          "subtitle": "Világító felirat koncertekre"
+        },
+        "tr": {
+          "name": "LED Yazı - Kayan Yazı Tabela",
+          "subtitle": "Konser için LED banner"
+        },
+        "zh_Hans": {
+          "name": "手持弹幕 - LED跑马灯灯牌",
+          "subtitle": "演唱会应援字幕、接机举牌神器"
+        },
+        "ar": {
+          "name": "LED Banner - لوحة LED متحركة",
+          "subtitle": "نص متحرك مضيء للحفلات"
+        },
+        "sv": {
+          "name": "LED Banner - Rullande Text",
+          "subtitle": "Lysskylt för konserter"
+        },
+        "ms": {
+          "name": "LED Banner - Tulisan Bergerak",
+          "subtitle": "Running text untuk konsert"
+        },
+        "pl": {
+          "name": "LED Banner - Napis Przewijany",
+          "subtitle": "Świecący tekst na koncerty"
+        },
+        "ru": {
+          "name": "Бегущая строка - LED табло",
+          "subtitle": "LED баннер для концертов"
+        },
+        "it": {
+          "name": "Scritta Scorrevole: LED Banner",
+          "subtitle": "Insegna luminosa per concerti"
+        },
+        "nb": {
+          "name": "Rullende Tekst - LED Banner",
+          "subtitle": "Lysskilt for konserter"
+        },
+        "ja": {
+          "name": "電光掲示板 - LEDバナー・応援うちわ",
+          "subtitle": "推し活・ライブで文字を流せる"
+        },
         "id": {
-          "name": "SoftPage: Baca Novel EPUB TXT",
-          "subtitle": "Ebook offline, tanpa iklan"
+          "name": "Tulisan Berjalan: LED Banner",
+          "subtitle": "Running text untuk konser"
+        },
+        "da": {
+          "name": "LED Banner - Rullende Tekst",
+          "subtitle": "Lysskilt til koncerter"
+        },
+        "vi": {
+          "name": "Chữ Chạy LED - Bảng LED Banner",
+          "subtitle": "Đèn led chữ chạy cho concert"
+        },
+        "th": {
+          "name": "ป้ายไฟวิ่ง LED - ป้ายไฟเชียร์",
+          "subtitle": "ไฟวิ่งตัวหนังสือ คอนเสิร์ต"
+        },
+        "he": {
+          "name": "טקסט רץ - LED Banner",
+          "subtitle": "שלט לד זוהר להופעות"
+        },
+        "nl": {
+          "name": "Lichtkrant - LED Banner",
+          "subtitle": "LED tekst voor concerten"
+        },
+        "hi": {
+          "name": "LED Banner: Scroller & Marquee",
+          "subtitle": "कॉन्सर्ट के लिए LED बोर्ड"
+        },
+        "ko": {
+          "name": "LED 전광판 - 응원 슬로건·네온",
+          "subtitle": "콘서트 응원 문구를 흐르는 글자로"
+        },
+        "uk": {
+          "name": "LED Banner - Біжучий рядок",
+          "subtitle": "Світлове табло для концертів"
+        },
+        "zh_Hant": {
+          "name": "LED 跑馬燈 - 燈牌、手持彈幕",
+          "subtitle": "演唱會應援舉牌、接機字幕看板"
+        },
+        "te": {
+          "name": "LED Banner: Scrolling Text",
+          "subtitle": "కచేరీలకు మెరిసే LED బోర్డు"
+        },
+        "ca": {
+          "name": "LED Banner - Rètol Lluminós",
+          "subtitle": "Text lluminós per a concerts"
+        },
+        "hr": {
+          "name": "LED Banner - Pokretni Tekst",
+          "subtitle": "Svjetleći natpis za koncerte"
         }
       }
     }
