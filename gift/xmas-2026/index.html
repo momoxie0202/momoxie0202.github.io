@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#c62828">
+<title>Christmas Gift</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@900&family=Noto+Serif+TC:wght@900&family=Noto+Serif+SC:wght@900&family=Noto+Serif+JP:wght@900&family=Noto+Serif+Thai:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c62828;--red-dark:#7f1d1d;--cream:#fdf8f3;--ink:#1f2937;--sub:#4b5563;--muted:#6b7280;--line:#f1e4da;--gold:#f5c451}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Hiragino Sans","Noto Sans",system-ui,sans-serif;line-height:1.5}
+.serif{font-family:"Noto Serif","Noto Serif TC","Noto Serif SC","Noto Serif JP","Noto Serif Thai",serif;font-weight:900}
+:lang(zh-Hans) .serif{font-family:"Noto Serif SC","Noto Serif",serif}
+:lang(ja) .serif{font-family:"Noto Serif JP","Noto Serif",serif}
+:lang(th) .serif{font-family:"Noto Serif Thai","Noto Serif",serif}
+.wrap{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+.hero{background:var(--red);color:#fff;padding:calc(44px + env(safe-area-inset-top)) 24px 84px;display:flex;flex-direction:column;gap:10px}
+.eyebrow{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#ffe4e6}
+h1{margin:0;font-size:32px;line-height:1.3;white-space:pre-line}
+.hero p{margin:0;font-size:15px;line-height:1.6;color:#ffe4e6}
+.main{margin:-56px 16px 0;position:relative}
+.card{background:#fff;border-radius:24px;padding:22px 20px 20px;display:flex;flex-direction:column;gap:16px;box-shadow:0 10px 30px rgba(127,29,29,.18);overflow:hidden;position:relative}
+.ribbon{position:absolute;top:0;right:0;background:var(--gold);color:#5b3a00;font-size:12px;font-weight:900;padding:8px 14px 8px 18px;border-bottom-left-radius:16px}
+.head{display:flex;align-items:center;gap:16px;padding-top:26px}
+.head img{width:88px;height:88px;border-radius:20px;object-fit:cover;flex-shrink:0}
+.head .txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.pick{font-size:12px;font-weight:700;color:var(--red)}
+h2{margin:0;font-size:22px;line-height:1.25}
+.desc{font-size:14px;line-height:1.5;color:var(--sub)}
+.coupon{background:#fdf2f2;border:1.5px dashed #f3b4b4;border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.coupon .lbl{font-size:12px;color:var(--muted)}
+.prices{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.was{font-size:15px;color:var(--muted);text-decoration:line-through}
+.now{font-size:32px;font-weight:900;color:var(--red);line-height:1.1}
+.sale{font-size:21px;font-weight:900;color:var(--red);line-height:1.2}
+.until{text-align:right;font-size:12px;line-height:1.5;color:var(--red-dark);font-weight:700;white-space:pre-line;flex-shrink:0}
+.btn{display:block;text-align:center;background:var(--red);color:#fff;font-size:17px;font-weight:700;text-decoration:none;border-radius:14px;padding:15px 0}
+.btn:active{background:#a61f1f}
+.sec{padding:28px 16px 0;display:flex;flex-direction:column;gap:10px}
+.sec-title{font-size:15px;font-weight:700;color:#374151;padding-left:4px}
+.row{background:#fff;border-radius:18px;padding:14px;display:flex;align-items:center;gap:14px;border:1px solid var(--line)}
+.row img{width:56px;height:56px;border-radius:13px;object-fit:cover;flex-shrink:0}
+.row .txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.row .name{font-size:16px;font-weight:700}
+.row .d{font-size:13px;line-height:1.5;color:var(--sub)}
+.row .d .w{text-decoration:line-through;color:var(--muted)}
+.row .d .n{color:var(--red);font-weight:700}
+.view{flex-shrink:0;color:var(--red);border:1.5px solid var(--red);font-size:15px;font-weight:700;text-decoration:none;border-radius:999px;padding:0 16px;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+.foot{margin:0;padding:28px 24px calc(32px + env(safe-area-inset-bottom));font-size:12px;line-height:1.6;color:var(--muted);text-align:center}
+@keyframes rise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.rise2{animation:rise .7s .2s cubic-bezier(.2,.8,.2,1) both}
+.rise3{animation:rise .7s .35s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){.rise,.rise2,.rise3{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"></path></svg>
+      <span data-t="eyebrow"></span>
+    </div>
+    <h1 class="serif" data-t="title"></h1>
+    <p data-t="lead"></p>
+  </header>
+
+  <main>
+    <div class="main rise">
+      <div class="card">
+        <div class="ribbon" data-t="ribbon"></div>
+        <div class="head">
+          <img src="truthordare.jpg" alt="" width="88" height="88">
+          <div class="txt">
+            <div class="pick" data-t="pick"></div>
+            <h2 class="serif" data-t="tod"></h2>
+            <div class="desc" data-t="todDesc"></div>
+          </div>
+        </div>
+        <div class="coupon">
+          <div id="priceBox"></div>
+          <div class="until" data-t="until"></div>
+        </div>
+        <a class="btn" href="https://apps.apple.com/app/id6777689064" data-t="cta"></a>
+      </div>
+    </div>
+
+    <section class="sec rise2">
+      <div class="sec-title" data-t="alsoSale"></div>
+      <div class="row">
+        <img src="drawguess.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="dg"></div><div class="d" id="dgDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6778296953" data-t="view" data-label="dg"></a>
+      </div>
+      <div class="row">
+        <img src="charades.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="ch"></div><div class="d" id="chDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6757603710" data-t="view" data-label="ch"></a>
+      </div>
+    </section>
+
+    <section class="sec rise3">
+      <div class="sec-title" data-t="tools"></div>
+      <div class="row">
+        <img src="quickkey.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="qk"></div><div class="d" data-t="qkDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6827450635" data-t="view" data-label="qk"></a>
+      </div>
+      <div class="row">
+        <img src="cleaner.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="cl"></div><div class="d" data-t="clDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6816571408" data-t="view" data-label="cl"></a>
+      </div>
+    </section>
+  </main>
+
+  <p class="foot" data-t="foot"></p>
+</div>
+
+<script>
+// 價格只在有確定售價的語言顯示（台灣、越南）；其他語言只寫「聖誕特價」，不放數字。
+var T = {
+  "zh-Hant": {
+    eyebrow: "聖誕禮物・給誰是臥底的你", title: "送你一份\n聖誕驚喜",
+    lead: "謝謝你支持誰是臥底！這些聚會遊戲聖誕限時特價，到 12/27（日）。",
+    ribbon: "聖誕特價", pick: "本季首推", tod: "真心話大冒險", todDesc: "轉盤抽題，聚會破冰超熱鬧",
+    priceLabel: "台灣售價・一次買斷", was: "NT$90", now: "NT$60", until: "限時到\n12/27（日）", cta: "前往 App Store",
+    alsoSale: "這兩款也一起特價", dg: "你畫我猜", dgDesc: "輪流畫、一起猜", ch: "比手畫腳", chDesc: "一人演、2600+ 題",
+    rowWas: "NT$90", rowNow: "NT$60",
+    tools: "順便推薦・我們做的好用工具", qk: "快捷鍵盤", qkDesc: "常用句一鍵貼上、顏文字、特殊字體",
+    cl: "Cleaner 照片清理", clDesc: "滑一滑刪照片，清出手機空間", view: "查看",
+    foot: "標示為台灣售價，其他地區以 App Store 顯示為準", docTitle: "聖誕禮物"
+  },
+  "zh-Hans": {
+    eyebrow: "圣诞礼物・给谁是卧底的你", title: "送你一份\n圣诞惊喜",
+    lead: "谢谢你支持谁是卧底！这些聚会游戏圣诞限时特价，到 12 月 27 日（周日）。",
+    ribbon: "圣诞特价", pick: "本季首推", tod: "真心话大冒险", todDesc: "转盘抽题，聚会破冰超热闹",
+    sale: "圣诞限时特价", until: "限时到\n12 月 27 日", cta: "前往 App Store",
+    alsoSale: "这两款也一起特价", dg: "你画我猜", dgDesc: "轮流画、一起猜", ch: "你演我猜", chDesc: "一人演、大家猜",
+    tools: "顺便推荐・我们做的好用工具", qk: "快捷键盘", qkDesc: "常用句一键粘贴、颜文字、特殊字体",
+    cl: "Cleaner 相册清理", clDesc: "滑一滑删照片，清出手机空间", view: "查看",
+    foot: "价格以 App Store 显示为准", docTitle: "圣诞礼物"
+  },
+  "vi": {
+    eyebrow: "Quà Giáng sinh・Dành cho bạn chơi Ai là gián điệp", title: "Một chút bất ngờ\ndịp Giáng sinh",
+    lead: "Cảm ơn bạn đã ủng hộ Ai là gián điệp! Các game nhóm này đang giảm giá Giáng sinh đến hết 27/12 (Chủ nhật).",
+    ribbon: "Giảm giá Giáng sinh", pick: "Gợi ý nổi bật", tod: "Thật hay Thách", todDesc: "Quay vòng bốc câu hỏi, phá băng cực vui",
+    priceLabel: "Giá tại Việt Nam・Mua một lần", was: "49.000 ₫", now: "32.000 ₫", until: "Đến hết\n27/12", cta: "Xem trên App Store",
+    alsoSale: "Hai game này cũng đang giảm giá", dg: "Vẽ & Đoán", dgDesc: "Thay phiên vẽ, cả nhóm cùng đoán", ch: "Đoán Chữ Cùng Nhau", chDesc: "Một người diễn, cả nhóm đoán",
+    rowWas: "49.000 ₫", rowNow: "32.000 ₫",
+    tools: "Gợi ý thêm・Công cụ hữu ích của chúng tôi", qk: "QuickKey", qkDesc: "Dán câu hay dùng chỉ một chạm, kaomoji, phông chữ đặc biệt",
+    cl: "Cleaner", clDesc: "Vuốt để xóa ảnh, giải phóng bộ nhớ", view: "Xem",
+    foot: "Giá hiển thị là giá tại Việt Nam; khu vực khác xem giá trên App Store", docTitle: "Quà Giáng sinh"
+  },
+  "en": {
+    eyebrow: "A Christmas gift for Who's the Spy? players", title: "A little\nChristmas surprise",
+    lead: "Thanks for playing Who's the Spy? Our other party games are on a Christmas sale until Dec 27.",
+    ribbon: "Christmas Sale", pick: "Top pick", tod: "Truth or Dare", todDesc: "Spin the wheel and break the ice",
+    sale: "Christmas sale", until: "Ends\nDec 27", cta: "View on the App Store",
+    alsoSale: "Also on sale", dg: "Draw & Guess", dgDesc: "Take turns drawing, everyone guesses", ch: "Charades", chDesc: "One acts it out, everyone guesses",
+    tools: "You might also like", qk: "QuickKey", qkDesc: "Paste saved phrases in one tap, kaomoji, fancy fonts",
+    cl: "Cleaner", clDesc: "Swipe to delete photos and free up space", view: "View",
+    foot: "See the App Store for the price in your region", docTitle: "Christmas Gift"
+  },
+  "ru": {
+    eyebrow: "Рождественский подарок для игроков «Кто шпион?»", title: "Небольшой\nрождественский сюрприз",
+    lead: "Спасибо, что играете в «Кто шпион?»! Другие наши игры для компании — со скидкой до 27 декабря.",
+    ribbon: "Рождественская скидка", pick: "Выбор сезона", tod: "Правда или действие", todDesc: "Крути колесо — и лёд растоплен",
+    sale: "Рождественская скидка", until: "До\n27 декабря", cta: "Открыть в App Store",
+    alsoSale: "Тоже со скидкой", dg: "Рисуй и угадывай", dgDesc: "Рисуйте по очереди, угадывают все", ch: "Charades", chDesc: "Один показывает, все угадывают",
+    tools: "Вам может понравиться", qk: "QuickKey", qkDesc: "Шаблоны фраз в одно касание, каомодзи, шрифты",
+    cl: "Cleaner", clDesc: "Удаляйте фото свайпом и освобождайте память", view: "Открыть",
+    foot: "Цену в вашем регионе смотрите в App Store", docTitle: "Рождественский подарок"
+  },
+  "tr": {
+    eyebrow: "Casus Kim? oyuncularına Noel hediyesi", title: "Küçük bir\nNoel sürprizi",
+    lead: "Casus Kim? oynadığın için teşekkürler! Diğer parti oyunlarımız 27 Aralık'a kadar Noel indiriminde.",
+    ribbon: "Noel İndirimi", pick: "Sezonun seçimi", tod: "Doğruluk mu Cesaret mi", todDesc: "Çarkı çevir, buzları erit",
+    sale: "Noel indirimi", until: "27 Aralık'a\nkadar", cta: "App Store'da gör",
+    alsoSale: "Bunlar da indirimde", dg: "Çiz ve Tahmin Et", dgDesc: "Sırayla çiz, herkes tahmin etsin", ch: "Charades", chDesc: "Biri anlatır, herkes tahmin eder",
+    tools: "Bunları da sevebilirsin", qk: "QuickKey", qkDesc: "Kayıtlı cümleleri tek dokunuşla yapıştır, kaomoji, süslü yazılar",
+    cl: "Cleaner", clDesc: "Kaydırarak fotoğraf sil, yer aç", view: "Gör",
+    foot: "Bölgendeki fiyat için App Store'a bak", docTitle: "Noel Hediyesi"
+  },
+  "th": {
+    eyebrow: "ของขวัญคริสต์มาสสำหรับผู้เล่น Undercover", title: "เซอร์ไพรส์เล็ก ๆ\nรับคริสต์มาส",
+    lead: "ขอบคุณที่เล่น Undercover! เกมปาร์ตี้อื่น ๆ ของเราลดราคาคริสต์มาสถึง 27 ธ.ค.",
+    ribbon: "ลดราคาคริสต์มาส", pick: "แนะนำประจำซีซัน", tod: "จริงหรือกล้า", todDesc: "หมุนวงล้อสุ่มคำถาม ละลายพฤติกรรมสุดสนุก",
+    sale: "ลดราคาคริสต์มาส", until: "ถึง\n27 ธ.ค.", cta: "ดูใน App Store",
+    alsoSale: "ลดราคาด้วยเหมือนกัน", dg: "วาดแล้วทาย", dgDesc: "ผลัดกันวาด ทุกคนช่วยกันทาย", ch: "เกมใบ้คำ", chDesc: "คนหนึ่งแสดงท่าทาง ทุกคนทาย",
+    tools: "แอปอื่นที่คุณอาจชอบ", qk: "QuickKey", qkDesc: "วางข้อความที่ใช้บ่อยได้ในแตะเดียว อีโมติคอน ฟอนต์พิเศษ",
+    cl: "Cleaner", clDesc: "ปัดเพื่อลบรูป เพิ่มพื้นที่ในเครื่อง", view: "ดู",
+    foot: "ดูราคาในภูมิภาคของคุณได้ที่ App Store", docTitle: "ของขวัญคริสต์มาส"
+  },
+  "ja": {
+    eyebrow: "ワードウルフで遊んでくれたあなたへ", title: "ささやかな\nクリスマスプレゼント",
+    lead: "ワードウルフを遊んでくれてありがとう！ほかのパーティーゲームが 12月27日（日）までクリスマスセール中です。",
+    ribbon: "クリスマスセール", pick: "今季のおすすめ", tod: "真実か挑戦か", todDesc: "ルーレットでお題を決めて、場が一気に盛り上がる",
+    sale: "クリスマスセール", until: "12月27日\nまで", cta: "App Store で見る",
+    alsoSale: "こちらもセール中", dg: "お絵かき当て", dgDesc: "順番に描いて、みんなで当てる", ch: "ジェスチャーゲーム", chDesc: "ひとりが演じて、みんなで当てる",
+    tools: "こちらもおすすめ", qk: "QuickKey", qkDesc: "定型文をワンタップで貼り付け、顔文字、特殊フォント",
+    cl: "Cleaner 写真整理", clDesc: "スワイプで写真を削除して空き容量を確保", view: "見る",
+    foot: "お住まいの地域の価格は App Store でご確認ください", docTitle: "クリスマスプレゼント"
+  }
+};
+
+function pickLang() {
+  var q = new URLSearchParams(location.search).get("lang");
+  var list = q ? [q] : (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"]);
+  for (var i = 0; i < list.length; i++) {
+    var l = String(list[i]).toLowerCase().replace("_", "-");
+    if (l.indexOf("zh") === 0) {
+      if (/hant|-tw|-hk|-mo/.test(l)) return "zh-Hant";
+      return "zh-Hans";
+    }
+    var base = l.split("-")[0];
+    if (T[base]) return base;
+  }
+  return "en";
+}
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+}
+
+var lang = pickLang();
+var t = T[lang];
+document.documentElement.lang = lang;
+document.title = t.docTitle;
+document.querySelectorAll("[data-t]").forEach(function (n) {
+  n.textContent = t[n.getAttribute("data-t")] || "";
+});
+document.querySelectorAll("[data-label]").forEach(function (n) {
+  n.setAttribute("aria-label", t.view + " " + t[n.getAttribute("data-label")]);
+});
+
+var box = document.getElementById("priceBox");
+if (t.now) {
+  box.appendChild(el("div", "lbl", t.priceLabel));
+  var p = el("div", "prices");
+  p.appendChild(el("span", "was", t.was));
+  p.appendChild(el("span", "now", t.now));
+  box.appendChild(p);
+} else {
+  box.appendChild(el("div", "sale", t.sale));
+}
+
+[["dgDesc", "dgDesc"], ["chDesc", "chDesc"]].forEach(function (pair) {
+  var d = document.getElementById(pair[0]);
+  if (t.rowNow) {
+    d.appendChild(el("span", "w", t.rowWas));
+    d.appendChild(document.createTextNode(" "));
+    d.appendChild(el("span", "n", t.rowNow));
+    d.appendChild(document.createTextNode("・"));
+  }
+  d.appendChild(document.createTextNode(t[pair[1]]));
+});
+</script>
+</body>
+</html>
