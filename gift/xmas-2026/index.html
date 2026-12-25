@@ -75,33 +75,23 @@ h2{margin:0;font-size:22px;line-height:1.25}
       <div class="card">
         <div class="ribbon" data-t="ribbon"></div>
         <div class="head">
-          <img src="truthordare.jpg" alt="" width="88" height="88">
+          <img id="featImg" alt="" width="88" height="88">
           <div class="txt">
             <div class="pick" data-t="pick"></div>
-            <h2 class="serif" data-t="tod"></h2>
-            <div class="desc" data-t="todDesc"></div>
+            <h2 class="serif" id="featName"></h2>
+            <div class="desc" id="featDesc"></div>
           </div>
         </div>
         <div class="coupon">
           <div id="priceBox"></div>
           <div class="until" data-t="until"></div>
         </div>
-        <a class="btn" href="https://apps.apple.com/app/id6777689064" data-t="cta"></a>
+        <a class="btn" id="featBtn" data-t="cta"></a>
       </div>
     </div>
 
-    <section class="sec rise2">
-      <div class="sec-title" data-t="alsoSale"></div>
-      <div class="row">
-        <img src="drawguess.jpg" alt="" width="56" height="56">
-        <div class="txt"><div class="name" data-t="dg"></div><div class="d" id="dgDesc"></div></div>
-        <a class="view" href="https://apps.apple.com/app/id6778296953" data-t="view" data-label="dg"></a>
-      </div>
-      <div class="row">
-        <img src="charades.jpg" alt="" width="56" height="56">
-        <div class="txt"><div class="name" data-t="ch"></div><div class="d" id="chDesc"></div></div>
-        <a class="view" href="https://apps.apple.com/app/id6757603710" data-t="view" data-label="ch"></a>
-      </div>
+    <section class="sec rise2" id="saleSec">
+      <div class="sec-title" id="saleTitle"></div>
     </section>
 
     <section class="sec rise3">
@@ -124,90 +114,122 @@ h2{margin:0;font-size:22px;line-height:1.25}
 
 <script>
 // 價格只在有確定售價的語言顯示（台灣、越南）；其他語言只寫「聖誕特價」，不放數字。
+// ?from=<App> 決定是哪個 App 的付費公告連過來：抬頭換成該 App、推薦清單拿掉它自己。
+// 沒帶 from（誰是臥底的公告，已上線）時維持原本的誰是臥底版。
 var T = {
   "zh-Hant": {
-    eyebrow: "聖誕禮物・給誰是臥底的你", title: "送你一份\n聖誕驚喜",
-    lead: "謝謝你支持誰是臥底！這些聚會遊戲聖誕限時特價，到 12/27（日）。",
+    eyebrowG: "聖誕禮物・給{app}的你", eyebrowT: "聖誕禮物・給{app}的你", title: "送你一份\n聖誕驚喜",
+    leadG: "謝謝你支持{app}！這些聚會遊戲聖誕限時特價，到 12/27（日）。", leadT: "謝謝你支持{app}！這些聚會遊戲聖誕限時特價，到 12/27（日）。",
     ribbon: "聖誕特價", pick: "本季首推", tod: "真心話大冒險", todDesc: "轉盤抽題，聚會破冰超熱鬧",
+    ud: "誰是臥底", udDesc: "找出臥底，聚會推理超刺激",
     priceLabel: "台灣售價・一次買斷", was: "NT$90", now: "NT$60", until: "限時到\n12/27（日）", cta: "前往 App Store",
-    alsoSale: "這兩款也一起特價", dg: "你畫我猜", dgDesc: "輪流畫、一起猜", ch: "比手畫腳", chDesc: "一人演、2600+ 題",
+    alsoSale: "這兩款也一起特價", alsoSale3: "這幾款也一起特價", dg: "你畫我猜", dgDesc: "輪流畫、一起猜", ch: "比手畫腳", chDesc: "一人演、2600+ 題",
     rowWas: "NT$90", rowNow: "NT$60",
     tools: "順便推薦・我們做的好用工具", qk: "快捷鍵盤", qkDesc: "常用句一鍵貼上、顏文字、特殊字體",
     cl: "Cleaner 照片清理", clDesc: "滑一滑刪照片，清出手機空間", view: "查看",
     foot: "標示為台灣售價，其他地區以 App Store 顯示為準", docTitle: "聖誕禮物"
   },
   "zh-Hans": {
-    eyebrow: "圣诞礼物・给谁是卧底的你", title: "送你一份\n圣诞惊喜",
-    lead: "谢谢你支持谁是卧底！这些聚会游戏圣诞限时特价，到 12 月 27 日（周日）。",
+    eyebrowG: "圣诞礼物・给{app}的你", eyebrowT: "圣诞礼物・给{app}的你", title: "送你一份\n圣诞惊喜",
+    leadG: "谢谢你支持{app}！这些聚会游戏圣诞限时特价，到 12 月 27 日（周日）。", leadT: "谢谢你支持{app}！这些聚会游戏圣诞限时特价，到 12 月 27 日（周日）。",
     ribbon: "圣诞特价", pick: "本季首推", tod: "真心话大冒险", todDesc: "转盘抽题，聚会破冰超热闹",
+    ud: "谁是卧底", udDesc: "找出卧底，聚会推理超刺激",
     sale: "圣诞限时特价", until: "限时到\n12 月 27 日", cta: "前往 App Store",
-    alsoSale: "这两款也一起特价", dg: "你画我猜", dgDesc: "轮流画、一起猜", ch: "你演我猜", chDesc: "一人演、大家猜",
+    alsoSale: "这两款也一起特价", alsoSale3: "这几款也一起特价", dg: "你画我猜", dgDesc: "轮流画、一起猜", ch: "你演我猜", chDesc: "一人演、大家猜",
     tools: "顺便推荐・我们做的好用工具", qk: "快捷键盘", qkDesc: "常用句一键粘贴、颜文字、特殊字体",
     cl: "Cleaner 相册清理", clDesc: "滑一滑删照片，清出手机空间", view: "查看",
     foot: "价格以 App Store 显示为准", docTitle: "圣诞礼物"
   },
   "vi": {
-    eyebrow: "Quà Giáng sinh・Dành cho bạn chơi Ai là gián điệp", title: "Một chút bất ngờ\ndịp Giáng sinh",
-    lead: "Cảm ơn bạn đã ủng hộ Ai là gián điệp! Các game nhóm này đang giảm giá Giáng sinh đến hết 27/12 (Chủ nhật).",
+    eyebrowG: "Quà Giáng sinh・Dành cho bạn chơi {app}", eyebrowT: "Quà Giáng sinh・Dành cho bạn dùng {app}", title: "Một chút bất ngờ\ndịp Giáng sinh",
+    leadG: "Cảm ơn bạn đã ủng hộ {app}! Các game nhóm này đang giảm giá Giáng sinh đến hết 27/12 (Chủ nhật).",
+    leadT: "Cảm ơn bạn đã ủng hộ {app}! Các game nhóm này đang giảm giá Giáng sinh đến hết 27/12 (Chủ nhật).",
     ribbon: "Giảm giá Giáng sinh", pick: "Gợi ý nổi bật", tod: "Thật hay Thách", todDesc: "Quay vòng bốc câu hỏi, phá băng cực vui",
-    priceLabel: "Giá tại Việt Nam・Mua một lần", was: "49.000 ₫", now: "32.000 ₫", until: "Đến hết\n27/12", cta: "Xem trên App Store",
-    alsoSale: "Hai game này cũng đang giảm giá", dg: "Vẽ & Đoán", dgDesc: "Thay phiên vẽ, cả nhóm cùng đoán", ch: "Đoán Chữ Cùng Nhau", chDesc: "Một người diễn, cả nhóm đoán",
+    ud: "Ai là gián điệp", udDesc: "Tìm ra gián điệp, suy luận cực kịch tính",
+    priceLabel: "Giá tại Việt Nam・Mua một lần", was: "49.000 ₫", now: "32.000 ₫", udWas: "69.000 ₫", udNow: "42.000 ₫", until: "Đến hết\n27/12", cta: "Xem trên App Store",
+    alsoSale: "Hai game này cũng đang giảm giá", alsoSale3: "Các game này cũng đang giảm giá", dg: "Vẽ & Đoán", dgDesc: "Thay phiên vẽ, cả nhóm cùng đoán", ch: "Đoán Chữ Cùng Nhau", chDesc: "Một người diễn, cả nhóm đoán",
     rowWas: "49.000 ₫", rowNow: "32.000 ₫",
     tools: "Gợi ý thêm・Công cụ hữu ích của chúng tôi", qk: "QuickKey", qkDesc: "Dán câu hay dùng chỉ một chạm, kaomoji, phông chữ đặc biệt",
     cl: "Cleaner", clDesc: "Vuốt để xóa ảnh, giải phóng bộ nhớ", view: "Xem",
     foot: "Giá hiển thị là giá tại Việt Nam; khu vực khác xem giá trên App Store", docTitle: "Quà Giáng sinh"
   },
   "en": {
-    eyebrow: "A Christmas gift for Who's the Spy? players", title: "A little\nChristmas surprise",
-    lead: "Thanks for playing Who's the Spy? Our other party games are on a Christmas sale until Dec 27.",
+    eyebrowG: "A Christmas gift for {app} players", eyebrowT: "A Christmas gift for {app} users", title: "A little\nChristmas surprise",
+    leadG: "Thanks for playing {app}{bang} Our other party games are on a Christmas sale until Dec 27.",
+    leadT: "Thanks for using {app}! Our party games are on a Christmas sale until Dec 27.",
     ribbon: "Christmas Sale", pick: "Top pick", tod: "Truth or Dare", todDesc: "Spin the wheel and break the ice",
+    ud: "Who's the Spy?", udDesc: "Find the spy before they fool you",
     sale: "Christmas sale", until: "Ends\nDec 27", cta: "View on the App Store",
-    alsoSale: "Also on sale", dg: "Draw & Guess", dgDesc: "Take turns drawing, everyone guesses", ch: "Charades", chDesc: "One acts it out, everyone guesses",
+    alsoSale: "Also on sale", alsoSale3: "Also on sale", dg: "Draw & Guess", dgDesc: "Take turns drawing, everyone guesses", ch: "Charades", chDesc: "One acts it out, everyone guesses",
     tools: "You might also like", qk: "QuickKey", qkDesc: "Paste saved phrases in one tap, kaomoji, fancy fonts",
     cl: "Cleaner", clDesc: "Swipe to delete photos and free up space", view: "View",
     foot: "See the App Store for the price in your region", docTitle: "Christmas Gift"
   },
   "ru": {
-    eyebrow: "Рождественский подарок для игроков «Кто шпион?»", title: "Небольшой\nрождественский сюрприз",
-    lead: "Спасибо, что играете в «Кто шпион?»! Другие наши игры для компании — со скидкой до 27 декабря.",
+    eyebrowG: "Рождественский подарок для игроков {app}", eyebrowT: "Рождественский подарок для пользователей {app}", title: "Небольшой\nрождественский сюрприз",
+    leadG: "Спасибо, что играете в {app}! Другие наши игры для компании — со скидкой до 27 декабря.",
+    leadT: "Спасибо, что пользуетесь {app}! Наши игры для компании — со скидкой до 27 декабря.",
     ribbon: "Рождественская скидка", pick: "Выбор сезона", tod: "Правда или действие", todDesc: "Крути колесо — и лёд растоплен",
+    ud: "Кто шпион?", udDesc: "Вычисли шпиона, пока он не обманул всех",
     sale: "Рождественская скидка", until: "До\n27 декабря", cta: "Открыть в App Store",
-    alsoSale: "Тоже со скидкой", dg: "Рисуй и угадывай", dgDesc: "Рисуйте по очереди, угадывают все", ch: "Charades", chDesc: "Один показывает, все угадывают",
+    alsoSale: "Тоже со скидкой", alsoSale3: "Тоже со скидкой", dg: "Рисуй и угадывай", dgDesc: "Рисуйте по очереди, угадывают все", ch: "Charades", chDesc: "Один показывает, все угадывают",
     tools: "Вам может понравиться", qk: "QuickKey", qkDesc: "Шаблоны фраз в одно касание, каомодзи, шрифты",
     cl: "Cleaner", clDesc: "Удаляйте фото свайпом и освобождайте память", view: "Открыть",
     foot: "Цену в вашем регионе смотрите в App Store", docTitle: "Рождественский подарок"
   },
   "tr": {
-    eyebrow: "Casus Kim? oyuncularına Noel hediyesi", title: "Küçük bir\nNoel sürprizi",
-    lead: "Casus Kim? oynadığın için teşekkürler! Diğer parti oyunlarımız 27 Aralık'a kadar Noel indiriminde.",
+    eyebrowG: "{app} oyuncularına Noel hediyesi", eyebrowT: "{app} kullanıcılarına Noel hediyesi", title: "Küçük bir\nNoel sürprizi",
+    leadG: "{app} oynadığın için teşekkürler! Diğer parti oyunlarımız 27 Aralık'a kadar Noel indiriminde.",
+    leadT: "{app} kullandığın için teşekkürler! Parti oyunlarımız 27 Aralık'a kadar Noel indiriminde.",
     ribbon: "Noel İndirimi", pick: "Sezonun seçimi", tod: "Doğruluk mu Cesaret mi", todDesc: "Çarkı çevir, buzları erit",
+    ud: "Casus Kim?", udDesc: "Casusu bul, kimse seni kandıramasın",
     sale: "Noel indirimi", until: "27 Aralık'a\nkadar", cta: "App Store'da gör",
-    alsoSale: "Bunlar da indirimde", dg: "Çiz ve Tahmin Et", dgDesc: "Sırayla çiz, herkes tahmin etsin", ch: "Charades", chDesc: "Biri anlatır, herkes tahmin eder",
+    alsoSale: "Bunlar da indirimde", alsoSale3: "Bunlar da indirimde", dg: "Çiz ve Tahmin Et", dgDesc: "Sırayla çiz, herkes tahmin etsin", ch: "Charades", chDesc: "Biri anlatır, herkes tahmin eder",
     tools: "Bunları da sevebilirsin", qk: "QuickKey", qkDesc: "Kayıtlı cümleleri tek dokunuşla yapıştır, kaomoji, süslü yazılar",
     cl: "Cleaner", clDesc: "Kaydırarak fotoğraf sil, yer aç", view: "Gör",
     foot: "Bölgendeki fiyat için App Store'a bak", docTitle: "Noel Hediyesi"
   },
   "th": {
-    eyebrow: "ของขวัญคริสต์มาสสำหรับผู้เล่น Undercover", title: "เซอร์ไพรส์เล็ก ๆ\nรับคริสต์มาส",
-    lead: "ขอบคุณที่เล่น Undercover! เกมปาร์ตี้อื่น ๆ ของเราลดราคาคริสต์มาสถึง 27 ธ.ค.",
+    eyebrowG: "ของขวัญคริสต์มาสสำหรับผู้เล่น {app}", eyebrowT: "ของขวัญคริสต์มาสสำหรับผู้ใช้ {app}", title: "เซอร์ไพรส์เล็ก ๆ\nรับคริสต์มาส",
+    leadG: "ขอบคุณที่เล่น {app}! เกมปาร์ตี้อื่น ๆ ของเราลดราคาคริสต์มาสถึง 27 ธ.ค.",
+    leadT: "ขอบคุณที่ใช้ {app}! เกมปาร์ตี้ของเราลดราคาคริสต์มาสถึง 27 ธ.ค.",
     ribbon: "ลดราคาคริสต์มาส", pick: "แนะนำประจำซีซัน", tod: "จริงหรือกล้า", todDesc: "หมุนวงล้อสุ่มคำถาม ละลายพฤติกรรมสุดสนุก",
+    ud: "Undercover", udDesc: "หาตัวสายลับให้เจอ ก่อนโดนหลอก",
     sale: "ลดราคาคริสต์มาส", until: "ถึง\n27 ธ.ค.", cta: "ดูใน App Store",
-    alsoSale: "ลดราคาด้วยเหมือนกัน", dg: "วาดแล้วทาย", dgDesc: "ผลัดกันวาด ทุกคนช่วยกันทาย", ch: "เกมใบ้คำ", chDesc: "คนหนึ่งแสดงท่าทาง ทุกคนทาย",
+    alsoSale: "ลดราคาด้วยเหมือนกัน", alsoSale3: "ลดราคาด้วยเหมือนกัน", dg: "วาดแล้วทาย", dgDesc: "ผลัดกันวาด ทุกคนช่วยกันทาย", ch: "เกมใบ้คำ", chDesc: "คนหนึ่งแสดงท่าทาง ทุกคนทาย",
     tools: "แอปอื่นที่คุณอาจชอบ", qk: "QuickKey", qkDesc: "วางข้อความที่ใช้บ่อยได้ในแตะเดียว อีโมติคอน ฟอนต์พิเศษ",
     cl: "Cleaner", clDesc: "ปัดเพื่อลบรูป เพิ่มพื้นที่ในเครื่อง", view: "ดู",
     foot: "ดูราคาในภูมิภาคของคุณได้ที่ App Store", docTitle: "ของขวัญคริสต์มาส"
   },
   "ja": {
-    eyebrow: "ワードウルフで遊んでくれたあなたへ", title: "ささやかな\nクリスマスプレゼント",
-    lead: "ワードウルフを遊んでくれてありがとう！ほかのパーティーゲームが 12月27日（日）までクリスマスセール中です。",
+    eyebrowG: "{app}で遊んでくれたあなたへ", eyebrowT: "{app}を使ってくれたあなたへ", title: "ささやかな\nクリスマスプレゼント",
+    leadG: "{app}を遊んでくれてありがとう！ほかのパーティーゲームが 12月27日（日）までクリスマスセール中です。",
+    leadT: "{app}を使ってくれてありがとう！パーティーゲームが 12月27日（日）までクリスマスセール中です。",
     ribbon: "クリスマスセール", pick: "今季のおすすめ", tod: "真実か挑戦か", todDesc: "ルーレットでお題を決めて、場が一気に盛り上がる",
+    ud: "ワードウルフ", udDesc: "会話の中からウルフを見つけ出す",
     sale: "クリスマスセール", until: "12月27日\nまで", cta: "App Store で見る",
-    alsoSale: "こちらもセール中", dg: "お絵かき当て", dgDesc: "順番に描いて、みんなで当てる", ch: "ジェスチャーゲーム", chDesc: "ひとりが演じて、みんなで当てる",
+    alsoSale: "こちらもセール中", alsoSale3: "こちらもセール中", dg: "お絵かき当て", dgDesc: "順番に描いて、みんなで当てる", ch: "ジェスチャーゲーム", chDesc: "ひとりが演じて、みんなで当てる",
     tools: "こちらもおすすめ", qk: "QuickKey", qkDesc: "定型文をワンタップで貼り付け、顔文字、特殊フォント",
     cl: "Cleaner 写真整理", clDesc: "スワイプで写真を削除して空き容量を確保", view: "見る",
     foot: "お住まいの地域の価格は App Store でご確認ください", docTitle: "クリスマスプレゼント"
   }
 };
+
+// 抬頭裡的 App 名稱（俄文加書名號）
+var APPNAME = {
+  ud: { ru: "«Кто шпион?»" },
+  tod: { ru: "«Правда или действие»" },
+  dg: { ru: "«Рисуй и угадывай»" },
+  sm: { all: "SyncMirror" }
+};
+var GAMES = {
+  tod: { id: "6777689064", img: "truthordare.jpg" },
+  ud: { id: "6757357535", img: "undercover.jpg" },
+  dg: { id: "6778296953", img: "drawguess.jpg" },
+  ch: { id: "6757603710", img: "charades.jpg" }
+};
+var ORDER = ["tod", "ud", "dg", "ch"];
+var FROM = { undercover: "ud", truthordare: "tod", drawguess: "dg", syncmirror: "sm" };
 
 function pickLang() {
   var q = new URLSearchParams(location.search).get("lang");
@@ -233,35 +255,73 @@ function el(tag, cls, text) {
 
 var lang = pickLang();
 var t = T[lang];
+var src = FROM[new URLSearchParams(location.search).get("from")] || "ud";
+var srcName = (APPNAME[src] && (APPNAME[src][lang] || APPNAME[src].all)) || t[src];
+var isTool = src === "sm";
+t.eyebrow = t[isTool ? "eyebrowT" : "eyebrowG"].replace("{app}", srcName);
+t.lead = t[isTool ? "leadT" : "leadG"].replace("{app}", srcName).replace("{bang}", /[?!]$/.test(srcName) ? "" : "!");
+
+var games = ORDER.filter(function (k) { return k !== src; });
+var feat = games[0];
+var rest = games.slice(1);
+
 document.documentElement.lang = lang;
 document.title = t.docTitle;
 document.querySelectorAll("[data-t]").forEach(function (n) {
   n.textContent = t[n.getAttribute("data-t")] || "";
 });
-document.querySelectorAll("[data-label]").forEach(function (n) {
-  n.setAttribute("aria-label", t.view + " " + t[n.getAttribute("data-label")]);
-});
+
+document.getElementById("featImg").src = GAMES[feat].img;
+document.getElementById("featName").textContent = t[feat];
+document.getElementById("featDesc").textContent = t[feat + "Desc"];
+document.getElementById("featBtn").href = "https://apps.apple.com/app/id" + GAMES[feat].id;
+
+function priceOf(k, row) {
+  if (t[k + "Now"]) return [t[k + "Was"], t[k + "Now"]];
+  if (row ? t.rowNow : t.now) return row ? [t.rowWas, t.rowNow] : [t.was, t.now];
+  return null;
+}
 
 var box = document.getElementById("priceBox");
-if (t.now) {
+var fp = priceOf(feat, false);
+if (fp) {
   box.appendChild(el("div", "lbl", t.priceLabel));
   var p = el("div", "prices");
-  p.appendChild(el("span", "was", t.was));
-  p.appendChild(el("span", "now", t.now));
+  p.appendChild(el("span", "was", fp[0]));
+  p.appendChild(el("span", "now", fp[1]));
   box.appendChild(p);
 } else {
   box.appendChild(el("div", "sale", t.sale));
 }
 
-[["dgDesc", "dgDesc"], ["chDesc", "chDesc"]].forEach(function (pair) {
-  var d = document.getElementById(pair[0]);
-  if (t.rowNow) {
-    d.appendChild(el("span", "w", t.rowWas));
+var sec = document.getElementById("saleSec");
+document.getElementById("saleTitle").textContent = rest.length > 2 ? t.alsoSale3 : t.alsoSale;
+rest.forEach(function (k) {
+  var row = el("div", "row");
+  var img = el("img");
+  img.src = GAMES[k].img; img.alt = ""; img.width = 56; img.height = 56;
+  row.appendChild(img);
+  var txt = el("div", "txt");
+  txt.appendChild(el("div", "name", t[k]));
+  var d = el("div", "d");
+  var rp = priceOf(k, true);
+  if (rp) {
+    d.appendChild(el("span", "w", rp[0]));
     d.appendChild(document.createTextNode(" "));
-    d.appendChild(el("span", "n", t.rowNow));
+    d.appendChild(el("span", "n", rp[1]));
     d.appendChild(document.createTextNode("・"));
   }
-  d.appendChild(document.createTextNode(t[pair[1]]));
+  d.appendChild(document.createTextNode(t[k + "Desc"]));
+  txt.appendChild(d);
+  row.appendChild(txt);
+  var a = el("a", "view", t.view);
+  a.href = "https://apps.apple.com/app/id" + GAMES[k].id;
+  a.setAttribute("aria-label", t.view + " " + t[k]);
+  row.appendChild(a);
+  sec.appendChild(row);
+});
+document.querySelectorAll("[data-label]").forEach(function (n) {
+  n.setAttribute("aria-label", t.view + " " + t[n.getAttribute("data-label")]);
 });
 </script>
 </body>
