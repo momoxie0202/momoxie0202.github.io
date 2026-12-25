@@ -106,6 +106,16 @@ h2{margin:0;font-size:22px;line-height:1.25}
         <div class="txt"><div class="name" data-t="cl"></div><div class="d" data-t="clDesc"></div></div>
         <a class="view" href="https://apps.apple.com/app/id6816571408" data-t="view" data-label="cl"></a>
       </div>
+      <div class="row">
+        <img src="marquee.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="mq"></div><div class="d" data-t="mqDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6837899324" data-t="view" data-label="mq"></a>
+      </div>
+      <div class="row">
+        <img src="reader.jpg" alt="" width="56" height="56">
+        <div class="txt"><div class="name" data-t="rd"></div><div class="d" data-t="rdDesc"></div></div>
+        <a class="view" href="https://apps.apple.com/app/id6804235907" data-t="view" data-label="rd"></a>
+      </div>
     </section>
   </main>
 
@@ -114,7 +124,7 @@ h2{margin:0;font-size:22px;line-height:1.25}
 
 <script>
 // 價格只在有確定售價的語言顯示（台灣、越南）；其他語言只寫「聖誕特價」，不放數字。
-// ?from=<App> 決定是哪個 App 的付費公告連過來：抬頭換成該 App、推薦清單拿掉它自己。
+// ?from=<App> 決定是哪個 App 的付費公告連過來：抬頭換成該 App、首推換成別款；四款遊戲一律全部列出（使用者 2026-12-25）。
 // 沒帶 from（誰是臥底的公告，已上線）時維持原本的誰是臥底版。
 var T = {
   "zh-Hant": {
@@ -126,7 +136,8 @@ var T = {
     alsoSale: "這兩款也一起特價", alsoSale3: "這幾款也一起特價", dg: "你畫我猜", dgDesc: "輪流畫、一起猜", ch: "比手畫腳", chDesc: "一人演、2600+ 題",
     rowWas: "NT$90", rowNow: "NT$60",
     tools: "順便推薦・我們做的好用工具", qk: "快捷鍵盤", qkDesc: "常用句一鍵貼上、顏文字、特殊字體",
-    cl: "Cleaner 照片清理", clDesc: "滑一滑刪照片，清出手機空間", view: "查看",
+    cl: "Cleaner 照片清理", clDesc: "滑一滑刪照片，清出手機空間", mq: "LED 跑馬燈", mqDesc: "演唱會應援舉牌、接機字幕看板",
+    rd: "SoftPage 小說閱讀", rdDesc: "簡轉繁、無廣告，離線看電子書", view: "查看",
     foot: "標示為台灣售價，其他地區以 App Store 顯示為準", docTitle: "聖誕禮物"
   },
   "zh-Hans": {
@@ -137,7 +148,8 @@ var T = {
     sale: "圣诞限时特价", until: "限时到\n12 月 27 日", cta: "前往 App Store",
     alsoSale: "这两款也一起特价", alsoSale3: "这几款也一起特价", dg: "你画我猜", dgDesc: "轮流画、一起猜", ch: "你演我猜", chDesc: "一人演、大家猜",
     tools: "顺便推荐・我们做的好用工具", qk: "快捷键盘", qkDesc: "常用句一键粘贴、颜文字、特殊字体",
-    cl: "Cleaner 相册清理", clDesc: "滑一滑删照片，清出手机空间", view: "查看",
+    cl: "Cleaner 相册清理", clDesc: "滑一滑删照片，清出手机空间", mq: "LED 跑马灯", mqDesc: "演唱会应援字幕、接机举牌神器",
+    rd: "SoftPage 小说阅读", rdDesc: "EPUB、TXT 电子书，无广告离线看", view: "查看",
     foot: "价格以 App Store 显示为准", docTitle: "圣诞礼物"
   },
   "vi": {
@@ -150,7 +162,8 @@ var T = {
     alsoSale: "Hai game này cũng đang giảm giá", alsoSale3: "Các game này cũng đang giảm giá", dg: "Vẽ & Đoán", dgDesc: "Thay phiên vẽ, cả nhóm cùng đoán", ch: "Đoán Chữ Cùng Nhau", chDesc: "Một người diễn, cả nhóm đoán",
     rowWas: "49.000 ₫", rowNow: "32.000 ₫",
     tools: "Gợi ý thêm・Công cụ hữu ích của chúng tôi", qk: "QuickKey", qkDesc: "Dán câu hay dùng chỉ một chạm, kaomoji, phông chữ đặc biệt",
-    cl: "Cleaner", clDesc: "Vuốt để xóa ảnh, giải phóng bộ nhớ", view: "Xem",
+    cl: "Cleaner", clDesc: "Vuốt để xóa ảnh, giải phóng bộ nhớ", mq: "Chữ Chạy LED", mqDesc: "Bảng chữ chạy LED cho concert",
+    rd: "SoftPage", rdDesc: "Đọc truyện EPUB, TXT offline, không quảng cáo", view: "Xem",
     foot: "Giá hiển thị là giá tại Việt Nam; khu vực khác xem giá trên App Store", docTitle: "Quà Giáng sinh"
   },
   "en": {
@@ -162,7 +175,8 @@ var T = {
     sale: "Christmas sale", until: "Ends\nDec 27", cta: "View on the App Store",
     alsoSale: "Also on sale", alsoSale3: "Also on sale", dg: "Draw & Guess", dgDesc: "Take turns drawing, everyone guesses", ch: "Charades", chDesc: "One acts it out, everyone guesses",
     tools: "You might also like", qk: "QuickKey", qkDesc: "Paste saved phrases in one tap, kaomoji, fancy fonts",
-    cl: "Cleaner", clDesc: "Swipe to delete photos and free up space", view: "View",
+    cl: "Cleaner", clDesc: "Swipe to delete photos and free up space", mq: "LED Banner", mqDesc: "Scrolling text signs for concerts",
+    rd: "SoftPage", rdDesc: "EPUB & TXT reader, no ads", view: "View",
     foot: "See the App Store for the price in your region", docTitle: "Christmas Gift"
   },
   "ru": {
@@ -174,7 +188,8 @@ var T = {
     sale: "Рождественская скидка", until: "До\n27 декабря", cta: "Открыть в App Store",
     alsoSale: "Тоже со скидкой", alsoSale3: "Тоже со скидкой", dg: "Рисуй и угадывай", dgDesc: "Рисуйте по очереди, угадывают все", ch: "Charades", chDesc: "Один показывает, все угадывают",
     tools: "Вам может понравиться", qk: "QuickKey", qkDesc: "Шаблоны фраз в одно касание, каомодзи, шрифты",
-    cl: "Cleaner", clDesc: "Удаляйте фото свайпом и освобождайте память", view: "Открыть",
+    cl: "Cleaner", clDesc: "Удаляйте фото свайпом и освобождайте память", mq: "Бегущая строка", mqDesc: "LED-баннер для концертов",
+    rd: "SoftPage", rdDesc: "Читалка EPUB и TXT без рекламы", view: "Открыть",
     foot: "Цену в вашем регионе смотрите в App Store", docTitle: "Рождественский подарок"
   },
   "tr": {
@@ -186,7 +201,8 @@ var T = {
     sale: "Noel indirimi", until: "27 Aralık'a\nkadar", cta: "App Store'da gör",
     alsoSale: "Bunlar da indirimde", alsoSale3: "Bunlar da indirimde", dg: "Çiz ve Tahmin Et", dgDesc: "Sırayla çiz, herkes tahmin etsin", ch: "Charades", chDesc: "Biri anlatır, herkes tahmin eder",
     tools: "Bunları da sevebilirsin", qk: "QuickKey", qkDesc: "Kayıtlı cümleleri tek dokunuşla yapıştır, kaomoji, süslü yazılar",
-    cl: "Cleaner", clDesc: "Kaydırarak fotoğraf sil, yer aç", view: "Gör",
+    cl: "Cleaner", clDesc: "Kaydırarak fotoğraf sil, yer aç", mq: "LED Yazı", mqDesc: "Konserler için kayan LED yazı",
+    rd: "SoftPage", rdDesc: "Reklamsız EPUB ve TXT okuyucu", view: "Gör",
     foot: "Bölgendeki fiyat için App Store'a bak", docTitle: "Noel Hediyesi"
   },
   "th": {
@@ -198,7 +214,8 @@ var T = {
     sale: "ลดราคาคริสต์มาส", until: "ถึง\n27 ธ.ค.", cta: "ดูใน App Store",
     alsoSale: "ลดราคาด้วยเหมือนกัน", alsoSale3: "ลดราคาด้วยเหมือนกัน", dg: "วาดแล้วทาย", dgDesc: "ผลัดกันวาด ทุกคนช่วยกันทาย", ch: "เกมใบ้คำ", chDesc: "คนหนึ่งแสดงท่าทาง ทุกคนทาย",
     tools: "แอปอื่นที่คุณอาจชอบ", qk: "QuickKey", qkDesc: "วางข้อความที่ใช้บ่อยได้ในแตะเดียว อีโมติคอน ฟอนต์พิเศษ",
-    cl: "Cleaner", clDesc: "ปัดเพื่อลบรูป เพิ่มพื้นที่ในเครื่อง", view: "ดู",
+    cl: "Cleaner", clDesc: "ปัดเพื่อลบรูป เพิ่มพื้นที่ในเครื่อง", mq: "ป้ายไฟวิ่ง LED", mqDesc: "ป้ายไฟตัวหนังสือสำหรับคอนเสิร์ต",
+    rd: "SoftPage", rdDesc: "อ่านนิยาย EPUB TXT ออฟไลน์ ไม่มีโฆษณา", view: "ดู",
     foot: "ดูราคาในภูมิภาคของคุณได้ที่ App Store", docTitle: "ของขวัญคริสต์มาส"
   },
   "ja": {
@@ -210,7 +227,8 @@ var T = {
     sale: "クリスマスセール", until: "12月27日\nまで", cta: "App Store で見る",
     alsoSale: "こちらもセール中", alsoSale3: "こちらもセール中", dg: "お絵かき当て", dgDesc: "順番に描いて、みんなで当てる", ch: "ジェスチャーゲーム", chDesc: "ひとりが演じて、みんなで当てる",
     tools: "こちらもおすすめ", qk: "QuickKey", qkDesc: "定型文をワンタップで貼り付け、顔文字、特殊フォント",
-    cl: "Cleaner 写真整理", clDesc: "スワイプで写真を削除して空き容量を確保", view: "見る",
+    cl: "Cleaner 写真整理", clDesc: "スワイプで写真を削除して空き容量を確保", mq: "電光掲示板", mqDesc: "推し活・ライブで文字を流せる",
+    rd: "SoftPage", rdDesc: "小説・EPUB・TXTを広告なしで", view: "見る",
     foot: "お住まいの地域の価格は App Store でご確認ください", docTitle: "クリスマスプレゼント"
   }
 };
@@ -263,7 +281,7 @@ t.lead = t[isTool ? "leadT" : "leadG"].replace("{app}", srcName).replace("{bang}
 
 var games = ORDER.filter(function (k) { return k !== src; });
 var feat = games[0];
-var rest = games.slice(1);
+var rest = ORDER.filter(function (k) { return k !== feat; });
 
 document.documentElement.lang = lang;
 document.title = t.docTitle;
