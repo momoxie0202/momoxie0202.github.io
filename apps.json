@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "categories": {
     "game": {
       "ar": "ألعاب",
@@ -96,6 +96,12 @@
         "current": 1,
         "native_a": 1
       }
+    }
+  },
+  "bannerWeights": {
+    "com.ms0517833.syncmirror": {
+      "com.momoxie.quickkey": 1,
+      "com.momoxie.cleaner": 1
     }
   },
   "apps": [
@@ -1607,133 +1613,133 @@
           "name": "Laufschrift - LED Banner",
           "subtitle": "Leuchtschrift für Konzerte"
         },
-        "th": {
-          "name": "ป้ายไฟวิ่ง LED - ป้ายไฟเชียร์",
-          "subtitle": "ไฟวิ่งตัวหนังสือ คอนเสิร์ต"
-        },
-        "zh_Hant": {
-          "name": "LED 跑馬燈 - 燈牌、手持彈幕",
-          "subtitle": "演唱會應援舉牌、接機字幕看板"
-        },
-        "sk": {
-          "name": "Bežiaci Text - LED Banner",
-          "subtitle": "Svietiaci nápis na koncerty"
-        },
-        "he": {
-          "name": "טקסט רץ - LED Banner",
-          "subtitle": "שלט לד זוהר להופעות"
-        },
-        "nl": {
-          "name": "Lichtkrant - LED Banner",
-          "subtitle": "LED tekst voor concerten"
+        "fi": {
+          "name": "LED Banner - Juokseva Teksti",
+          "subtitle": "Hehkuva valokyltti keikoille"
         },
         "zh_Hans": {
           "name": "手持弹幕 - LED跑马灯灯牌",
           "subtitle": "演唱会应援字幕、接机举牌神器"
         },
-        "da": {
-          "name": "LED Banner - Rullende Tekst",
-          "subtitle": "Lysskilt til koncerter"
-        },
-        "bn": {
+        "ta": {
           "name": "LED Banner: Scrolling Text",
-          "subtitle": "কনসার্টের জন্য LED বোর্ড"
-        },
-        "ca": {
-          "name": "LED Banner - Rètol Lluminós",
-          "subtitle": "Text lluminós per a concerts"
-        },
-        "hr": {
-          "name": "LED Banner - Pokretni Tekst",
-          "subtitle": "Svjetleći natpis za koncerte"
-        },
-        "el": {
-          "name": "Κυλιόμενο Κείμενο - LED Banner",
-          "subtitle": "LED Scroller για συναυλίες"
-        },
-        "pl": {
-          "name": "LED Banner - Napis Przewijany",
-          "subtitle": "Świecący tekst na koncerty"
+          "subtitle": "கச்சேரிக்கு ஒளிரும் LED பலகை"
         },
         "hu": {
           "name": "LED Banner - Futó Szöveg",
           "subtitle": "Világító felirat koncertekre"
         },
-        "vi": {
-          "name": "Chữ Chạy LED - Bảng LED Banner",
-          "subtitle": "Đèn led chữ chạy cho concert"
-        },
-        "ro": {
-          "name": "Text Derulant - LED Banner",
-          "subtitle": "LED Scroller pentru concerte"
-        },
-        "ta": {
+        "bn": {
           "name": "LED Banner: Scrolling Text",
-          "subtitle": "கச்சேரிக்கு ஒளிரும் LED பலகை"
-        },
-        "it": {
-          "name": "Scritta Scorrevole: LED Banner",
-          "subtitle": "Insegna luminosa per concerti"
+          "subtitle": "কনসার্টের জন্য LED বোর্ড"
         },
         "hi": {
           "name": "LED Banner: Scroller & Marquee",
           "subtitle": "कॉन्सर्ट के लिए LED बोर्ड"
         },
-        "uk": {
-          "name": "LED Banner - Біжучий рядок",
-          "subtitle": "Світлове табло для концертів"
+        "sl": {
+          "name": "LED Banner - Tekoči Napis",
+          "subtitle": "Svetleč neon napis za koncerte"
         },
-        "ru": {
-          "name": "Бегущая строка - LED табло",
-          "subtitle": "LED баннер для концертов"
-        },
-        "ms": {
-          "name": "LED Banner - Tulisan Bergerak",
-          "subtitle": "Running text untuk konsert"
-        },
-        "ja": {
-          "name": "電光掲示板 - LEDバナー・応援うちわ",
-          "subtitle": "推し活・ライブで文字を流せる"
-        },
-        "fi": {
-          "name": "LED Banner - Juokseva Teksti",
-          "subtitle": "Hehkuva valokyltti keikoille"
-        },
-        "te": {
-          "name": "LED Banner: Scrolling Text",
-          "subtitle": "కచేరీలకు మెరిసే LED బోర్డు"
-        },
-        "ar": {
-          "name": "LED Banner - لوحة LED متحركة",
-          "subtitle": "نص متحرك مضيء للحفلات"
-        },
-        "cs": {
-          "name": "Běžící Text - LED Banner",
-          "subtitle": "Světelný nápis na koncerty"
-        },
-        "nb": {
-          "name": "Rullende Tekst - LED Banner",
-          "subtitle": "Lysskilt for konserter"
+        "vi": {
+          "name": "Chữ Chạy LED - Bảng LED Banner",
+          "subtitle": "Đèn led chữ chạy cho concert"
         },
         "ko": {
           "name": "LED 전광판 - 응원 슬로건·네온",
           "subtitle": "콘서트 응원 문구를 흐르는 글자로"
         },
-        "sv": {
-          "name": "LED Banner - Rullande Text",
-          "subtitle": "Lysskylt för konserter"
+        "pl": {
+          "name": "LED Banner - Napis Przewijany",
+          "subtitle": "Świecący tekst na koncerty"
+        },
+        "he": {
+          "name": "טקסט רץ - LED Banner",
+          "subtitle": "שלט לד זוהר להופעות"
+        },
+        "zh_Hant": {
+          "name": "LED 跑馬燈 - 燈牌、手持彈幕",
+          "subtitle": "演唱會應援舉牌、接機字幕看板"
+        },
+        "da": {
+          "name": "LED Banner - Rullende Tekst",
+          "subtitle": "Lysskilt til koncerter"
+        },
+        "th": {
+          "name": "ป้ายไฟวิ่ง LED - ป้ายไฟเชียร์",
+          "subtitle": "ไฟวิ่งตัวหนังสือ คอนเสิร์ต"
         },
         "id": {
           "name": "Tulisan Berjalan: LED Banner",
           "subtitle": "Running text untuk konser"
         },
-        "sl": {
-          "name": "LED Banner - Tekoči Napis",
-          "subtitle": "Svetleč neon napis za koncerte"
+        "ru": {
+          "name": "Бегущая строка - LED табло",
+          "subtitle": "LED баннер для концертов"
+        },
+        "ar": {
+          "name": "LED Banner - لوحة LED متحركة",
+          "subtitle": "نص متحرك مضيء للحفلات"
+        },
+        "sv": {
+          "name": "LED Banner - Rullande Text",
+          "subtitle": "Lysskylt för konserter"
+        },
+        "ja": {
+          "name": "電光掲示板 - LEDバナー・応援うちわ",
+          "subtitle": "推し活・ライブで文字を流せる"
+        },
+        "te": {
+          "name": "LED Banner: Scrolling Text",
+          "subtitle": "కచేరీలకు మెరిసే LED బోర్డు"
+        },
+        "ca": {
+          "name": "LED Banner - Rètol Lluminós",
+          "subtitle": "Text lluminós per a concerts"
+        },
+        "it": {
+          "name": "Scritta Scorrevole: LED Banner",
+          "subtitle": "Insegna luminosa per concerti"
+        },
+        "uk": {
+          "name": "LED Banner - Біжучий рядок",
+          "subtitle": "Світлове табло для концертів"
+        },
+        "nb": {
+          "name": "Rullende Tekst - LED Banner",
+          "subtitle": "Lysskilt for konserter"
         },
         "tr": {
           "name": "LED Yazı - Kayan Yazı Tabela",
           "subtitle": "Konser için LED banner"
+        },
+        "ms": {
+          "name": "LED Banner - Tulisan Bergerak",
+          "subtitle": "Running text untuk konsert"
+        },
+        "ro": {
+          "name": "Text Derulant - LED Banner",
+          "subtitle": "LED Scroller pentru concerte"
+        },
+        "cs": {
+          "name": "Běžící Text - LED Banner",
+          "subtitle": "Světelný nápis na koncerty"
+        },
+        "hr": {
+          "name": "LED Banner - Pokretni Tekst",
+          "subtitle": "Svjetleći natpis za koncerte"
+        },
+        "sk": {
+          "name": "Bežiaci Text - LED Banner",
+          "subtitle": "Svietiaci nápis na koncerty"
+        },
+        "el": {
+          "name": "Κυλιόμενο Κείμενο - LED Banner",
+          "subtitle": "LED Scroller για συναυλίες"
+        },
+        "nl": {
+          "name": "Lichtkrant - LED Banner",
+          "subtitle": "LED tekst voor concerten"
         }
       }
     }
