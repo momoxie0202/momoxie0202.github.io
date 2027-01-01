@@ -2,8 +2,8 @@
 
 英文首頁：https://momoxie0202.github.io/en/
 
-> H.C 是獨立 App 開發者，做了 9 款 iPhone、iPad App，全部免費下載。主打練舞 App SyncMirror 與派對遊戲「誰是臥底」。SyncMirror 和喵轉盤也有 Android 版。
-> H.C is an indie developer of 9 free iPhone and iPad apps, led by the dance practice app SyncMirror and the party game Who's the Spy?.
+> H.C 是獨立 App 開發者，做了 10 款 iPhone、iPad App，全部免費下載。主打練舞 App SyncMirror 與派對遊戲「誰是臥底」。SyncMirror 和喵轉盤也有 Android 版。
+> H.C is an indie developer of 10 free iPhone and iPad apps, led by the dance practice app SyncMirror and the party game Who's the Spy?.
 
 ## 主打 App
 
@@ -19,6 +19,7 @@
 - [喵轉盤](https://momoxie0202.github.io/apps/meowwheel/)：中午吃什麼、去哪裡玩，點貓掌轉一圈決定。可建多個轉盤，iPhone、Apple Watch、Android。英文：https://momoxie0202.github.io/apps/meowwheel/en/
 - [快捷鍵盤](https://momoxie0202.github.io/apps/quickkey/)：常用句、顏文字存一次，任何 App 一點就輸入。
 - [SoftPage 小說閱讀器](https://momoxie0202.github.io/apps/softpage/)：從「檔案」匯入 EPUB、TXT 閱讀，自動分章、記住讀到哪，簡體可轉繁體，無廣告。iPhone、iPad。英文：https://momoxie0202.github.io/apps/softpage/en/
+- [LED 跑馬燈](https://apps.apple.com/app/id6837899324)：輸入文字就變成大字 LED 跑馬燈，演唱會應援、接機舉牌都能用；有 LED、霓虹、應援、接機等版型。iPhone、iPad。
 
 ## 教學（在各 App 介紹頁內）
 

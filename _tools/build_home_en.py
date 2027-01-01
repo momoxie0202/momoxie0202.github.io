@@ -12,10 +12,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://momoxie0202.github.io"
 
 TITLE = "Apps by H.C: Dance Practice and Party Game Apps for iPhone"
-DESC = ("9 free apps by indie developer H.C: SyncMirror for dance practice, party games like "
+DESC = ("10 free apps by indie developer H.C: SyncMirror for dance practice, party games like "
         "Who's the Spy? and Charades, plus photo cleanup, a snippet keyboard and an ad-free reader.")
 OG_TITLE = "Apps by H.C: dance practice, party games and everyday tools"
-OG_DESC = "Nine apps made by one indie developer. Find each app's guide and download link here."
+OG_DESC = "Ten apps made by one indie developer. Find each app's guide and download link here."
 
 
 def strip_blocks(s, lang):
@@ -45,8 +45,12 @@ def en_jsonld(s, zh):
     person, website = zh["@graph"][0], zh["@graph"][1]
     tools = s[s.index('id="en-dance"'):s.index('id="faq"')]
     items = []
-    cards = [re.search(r'<h3>(?:<img[^>]*>)?([^<]+)</h3><p>([^<]+)</p>.*?<a class="lk" href="([^"]+)"', a, re.S).groups()
-             for a in re.findall(r'<article class="[go]".*?</article>', tools, re.S)]
+    def card(a):
+        # 沒有介紹頁的 App（例如 LED 跑馬燈）卡片只有 App Store 按鈕，就用商店網址
+        n, d = re.search(r'<h3>(?:<img[^>]*>)?([^<]+)</h3><p>([^<]+)</p>', a, re.S).groups()
+        lk = re.search(r'<a class="lk" href="([^"]+)"', a) or re.search(r'<a class="store[^"]*"[^>]*href="([^"]+)"', a)
+        return n, d, lk.group(1)
+    cards = [card(a) for a in re.findall(r'<article class="[go]".*?</article>', tools, re.S)]
     hero = re.search(r'<a class="lk" href="([^"]+)"', tools)
     items.append(("SyncMirror", "Learn dances from video: mirror, slow down, loop a section, then record and compare.", hero.group(1)))
     items += [(n, d, u) for n, d, u in cards]
@@ -72,7 +76,7 @@ def en_jsonld(s, zh):
                 "numberOfItems": len(items),
                 "itemListElement": [
                     {"@type": "ListItem", "position": i + 1, "name": unesc(n), "description": unesc(d),
-                     "url": SITE + "/" + u.lstrip("/")}
+                     "url": u if u.startswith("http") else SITE + "/" + u.lstrip("/")}
                     for i, (n, d, u) in enumerate(items)
                 ],
             },
