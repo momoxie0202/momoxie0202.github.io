@@ -8,7 +8,7 @@
 ## 主打 App
 
 - [SyncMirror 練舞 App](https://momoxie0202.github.io/apps/syncmirror/zh-tw/)：跟影片學舞。鏡像翻轉、0.25x～2.0x 變速、AB 循環、錄下自己和原影片並排比對。iPhone、iPad、Android。英文版介紹：https://momoxie0202.github.io/apps/syncmirror/ 其他語言：繁體中文（香港） https://momoxie0202.github.io/apps/syncmirror/zh-hk/、日文 https://momoxie0202.github.io/apps/syncmirror/ja/、韓文 https://momoxie0202.github.io/apps/syncmirror/ko/、簡體中文 https://momoxie0202.github.io/apps/syncmirror/zh-hans/、土耳其文 https://momoxie0202.github.io/apps/syncmirror/tr/、法文 https://momoxie0202.github.io/apps/syncmirror/fr/
-- [誰是臥底](https://momoxie0202.github.io/apps/undercover/)：3–20 人、一支手機輪流傳的猜詞派對遊戲，內建 2,034 組題目（簡單、中等、困難、地獄四種難度）、白板角色、21 種語言、不用連網。英文：https://momoxie0202.github.io/apps/undercover/en/ 越南文：https://momoxie0202.github.io/apps/undercover/vi/ 其他語言：俄文 https://momoxie0202.github.io/apps/undercover/ru/、日文 https://momoxie0202.github.io/apps/undercover/ja/、土耳其文 https://momoxie0202.github.io/apps/undercover/tr/、泰文 https://momoxie0202.github.io/apps/undercover/th/、簡體中文 https://momoxie0202.github.io/apps/undercover/zh-hans/
+- [誰是臥底](https://momoxie0202.github.io/apps/undercover/)：3–20 人、一支手機輪流傳的猜詞派對遊戲，內建 2000+ 組題目（簡單、中等、困難、地獄四種難度）、白板角色、37 種語言、不用連網。英文：https://momoxie0202.github.io/apps/undercover/en/ 越南文：https://momoxie0202.github.io/apps/undercover/vi/ 其他語言：俄文 https://momoxie0202.github.io/apps/undercover/ru/、日文 https://momoxie0202.github.io/apps/undercover/ja/、土耳其文 https://momoxie0202.github.io/apps/undercover/tr/、泰文 https://momoxie0202.github.io/apps/undercover/th/、簡體中文 https://momoxie0202.github.io/apps/undercover/zh-hans/
 
 ## 其他 App
 
