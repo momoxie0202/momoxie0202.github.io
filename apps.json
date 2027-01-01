@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2027-01-01",
   "categories": {
     "game": {
       "ar": "ألعاب",
@@ -455,7 +455,7 @@
       "ratings": {
         "TW": {
           "score": 4.77,
-          "count": 30
+          "count": 31
         },
         "HK": {
           "score": 4.88,
@@ -482,8 +482,8 @@
           "count": 1
         },
         "SA": {
-          "score": 5,
-          "count": 4
+          "score": 4.8,
+          "count": 5
         }
       }
     },
@@ -646,7 +646,7 @@
       "ratings": {
         "TW": {
           "score": 5,
-          "count": 8
+          "count": 9
         }
       }
     },
@@ -655,7 +655,7 @@
       "bundleId": "com.momoxie.charades",
       "category": "game",
       "weight": 3,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/94/28/969428cc-e326-76e7-f0f6-a5ea47137dfe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/b7/c9/afb7c992-1140-2606-d548-be5782bce942/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "Charades - Forehead Guessing",
@@ -673,137 +673,137 @@
           "name": "Stirnraten - Pantomime Spiel",
           "subtitle": "Scharade & Partyspiel für alle"
         },
-        "ja": {
-          "name": "ジェスチャーゲーム - お題当て",
-          "subtitle": "おでこで当てる宴会パーティーゲーム"
-        },
-        "nl": {
-          "name": "Uitbeelden - Raad het woord",
-          "subtitle": "Partyspel & woordspel offline"
-        },
-        "tr": {
-          "name": "Sessiz Sinema - Kelime Oyunu",
-          "subtitle": "Grup ve arkadaş parti oyunları"
-        },
-        "uk": {
-          "name": "Пантоміма - Вгадай слово",
-          "subtitle": "Ігри для компанії, офлайн"
-        },
-        "vi": {
-          "name": "Đoán Chữ Cùng Nhau: Game Nhóm",
-          "subtitle": "Trò chơi đoán từ cho tiệc tùng"
-        },
-        "ta": {
-          "name": "டம் ஷராட்ஸ்: Dumb Charades",
-          "subtitle": "ஆஃப்லைன் பார்ட்டி கேம்"
-        },
-        "te": {
-          "name": "డమ్ షరాడ్స్: Dumb Charades",
-          "subtitle": "ఆఫ్‌లైన్ పార్టీ గేమ్"
-        },
-        "ca": {
-          "name": "Endevina la Paraula: Mímica",
-          "subtitle": "Jocs de festa sense internet"
-        },
-        "id": {
-          "name": "Tebak Gaya - Game Pesta",
-          "subtitle": "Tebak Kata di Kepala, Seru!"
-        },
-        "pl": {
-          "name": "Kalambury - Zgadnij słowo",
-          "subtitle": "Gry imprezowe i towarzyskie"
-        },
-        "sl": {
-          "name": "Pantomima - Ugani besedo",
-          "subtitle": "Družabne igre za zabavo"
-        },
-        "cs": {
-          "name": "Šarády - Hádej slovo",
-          "subtitle": "Pantomima a párty hry offline"
-        },
-        "da": {
-          "name": "Charades: Gæt ordet & mimeleg",
-          "subtitle": "Partyspil og ordspil for alle"
-        },
-        "sv": {
-          "name": "Gissa ordet: Charader & Mima",
-          "subtitle": "Sällskapsspel & partyspel"
-        },
-        "th": {
-          "name": "เกมใบ้คำ - ทายคำปาร์ตี้",
-          "subtitle": "ทายคำบนหัว ใบ้ท่าทางกับเพื่อน"
-        },
         "fi": {
           "name": "Arvaa sana - Pantomiimi",
           "subtitle": "Seurapeli & sanapeli juhliin"
-        },
-        "es": {
-          "name": "Charadas: Juego de la Frente",
-          "subtitle": "Mímica y juegos de fiesta"
-        },
-        "bn": {
-          "name": "ডাম শারাডস: Dumb Charades",
-          "subtitle": "বন্ধুদের সাথে অফলাইন গেম"
-        },
-        "el": {
-          "name": "Μάντεψε τη λέξη - Παντομίμα",
-          "subtitle": "Παιχνίδι παρέας χωρίς ίντερνετ"
-        },
-        "hr": {
-          "name": "Pantomima - Pogodi riječ",
-          "subtitle": "Društvene igre i asocijacije"
-        },
-        "zh_Hans": {
-          "name": "你演我猜 - 比划猜词聚会游戏",
-          "subtitle": "团建派对必玩，2600 题海量题库"
-        },
-        "sk": {
-          "name": "Šarády - Hádaj, kto som",
-          "subtitle": "Pantomíma a párty hry offline"
-        },
-        "ro": {
-          "name": "Mima - Ghicește cuvântul",
-          "subtitle": "Jocuri de petrecere și grup"
-        },
-        "hi": {
-          "name": "डंब शराड्स: Dumb Charades",
-          "subtitle": "दोस्तों संग ऑफ़लाइन पार्टी गेम"
-        },
-        "zh_Hant": {
-          "name": "比手畫腳 - 你演我猜・猜詞遊戲",
-          "subtitle": "派對團康必玩，2600 題在地題庫"
         },
         "ms": {
           "name": "Teka Kata: Charades Melayu",
           "subtitle": "Permainan parti offline"
         },
-        "hu": {
-          "name": "Pantomim - Szókitaláló játék",
-          "subtitle": "Ki vagyok én? Társasjáték"
+        "sv": {
+          "name": "Gissa ordet: Charader & Mima",
+          "subtitle": "Sällskapsspel & partyspel"
         },
-        "he": {
-          "name": "פנטומימה - נחש את המילה",
-          "subtitle": "משחקי חברה בלי אינטרנט"
+        "ca": {
+          "name": "Endevina la Paraula: Mímica",
+          "subtitle": "Jocs de festa sense internet"
         },
-        "it": {
-          "name": "Mimo - Indovina la Parola",
-          "subtitle": "Gioco di gruppo in compagnia"
+        "es": {
+          "name": "Charadas: Juego de la Frente",
+          "subtitle": "Mímica y juegos de fiesta"
+        },
+        "vi": {
+          "name": "Đoán Chữ Cùng Nhau: Game Nhóm",
+          "subtitle": "Trò chơi đoán từ cho tiệc tùng"
+        },
+        "ko": {
+          "name": "몸으로 말해요 - 제스처 게임",
+          "subtitle": "스피드퀴즈 단어 맞추기 파티게임"
         },
         "ar": {
           "name": "تمثيل صامت - خمن الكلمة",
           "subtitle": "العاب جماعية بدون نت"
         },
-        "nb": {
-          "name": "Mimelek - Gjett ordet",
-          "subtitle": "Charades og ordspill uten nett"
+        "sk": {
+          "name": "Šarády - Hádaj, kto som",
+          "subtitle": "Pantomíma a párty hry offline"
+        },
+        "sl": {
+          "name": "Pantomima - Ugani besedo",
+          "subtitle": "Družabne igre za zabavo"
+        },
+        "ja": {
+          "name": "ジェスチャーゲーム - お題当て",
+          "subtitle": "おでこで当てる宴会パーティーゲーム"
+        },
+        "zh_Hans": {
+          "name": "你演我猜 - 比划猜词聚会游戏",
+          "subtitle": "团建派对必玩，1900 题海量题库"
+        },
+        "hr": {
+          "name": "Pantomima - Pogodi riječ",
+          "subtitle": "Društvene igre i asocijacije"
+        },
+        "te": {
+          "name": "డమ్ షరాడ్స్: Dumb Charades",
+          "subtitle": "ఆఫ్‌లైన్ పార్టీ గేమ్"
+        },
+        "tr": {
+          "name": "Sessiz Sinema - Kelime Oyunu",
+          "subtitle": "Grup ve arkadaş parti oyunları"
+        },
+        "pl": {
+          "name": "Kalambury - Zgadnij słowo",
+          "subtitle": "Gry imprezowe i towarzyskie"
+        },
+        "hi": {
+          "name": "डंब शराड्स: Dumb Charades",
+          "subtitle": "दोस्तों संग ऑफ़लाइन पार्टी गेम"
+        },
+        "it": {
+          "name": "Mimo - Indovina la Parola",
+          "subtitle": "Gioco di gruppo in compagnia"
         },
         "ru": {
           "name": "Крокодил: угадай слово, шарады",
           "subtitle": "Игры для компании, офлайн"
         },
-        "ko": {
-          "name": "몸으로 말해요 - 제스처 게임",
-          "subtitle": "스피드퀴즈 단어 맞추기 파티게임"
+        "ro": {
+          "name": "Mima - Ghicește cuvântul",
+          "subtitle": "Jocuri de petrecere și grup"
+        },
+        "th": {
+          "name": "เกมใบ้คำ - ทายคำปาร์ตี้",
+          "subtitle": "ทายคำบนหัว ใบ้ท่าทางกับเพื่อน"
+        },
+        "id": {
+          "name": "Tebak Gaya - Game Pesta",
+          "subtitle": "Tebak Kata di Kepala, Seru!"
+        },
+        "cs": {
+          "name": "Šarády - Hádej slovo",
+          "subtitle": "Pantomima a párty hry offline"
+        },
+        "uk": {
+          "name": "Пантоміма - Вгадай слово",
+          "subtitle": "Ігри для компанії, офлайн"
+        },
+        "el": {
+          "name": "Μάντεψε τη λέξη - Παντομίμα",
+          "subtitle": "Παιχνίδι παρέας χωρίς ίντερνετ"
+        },
+        "zh_Hant": {
+          "name": "比手畫腳 - 你演我猜・猜詞遊戲",
+          "subtitle": "派對團康必玩，1900 題在地題庫"
+        },
+        "he": {
+          "name": "פנטומימה - נחש את המילה",
+          "subtitle": "משחקי חברה בלי אינטרנט"
+        },
+        "nb": {
+          "name": "Mimelek - Gjett ordet",
+          "subtitle": "Charades og ordspill uten nett"
+        },
+        "nl": {
+          "name": "Uitbeelden - Raad het woord",
+          "subtitle": "Partyspel & woordspel offline"
+        },
+        "hu": {
+          "name": "Pantomim - Szókitaláló játék",
+          "subtitle": "Ki vagyok én? Társasjáték"
+        },
+        "ta": {
+          "name": "டம் ஷராட்ஸ்: Dumb Charades",
+          "subtitle": "ஆஃப்லைன் பார்ட்டி கேம்"
+        },
+        "da": {
+          "name": "Charades: Gæt ordet & mimeleg",
+          "subtitle": "Partyspil og ordspil for alle"
+        },
+        "bn": {
+          "name": "ডাম শারাডস: Dumb Charades",
+          "subtitle": "বন্ধুদের সাথে অফলাইন গেম"
         }
       },
       "ratings": {
@@ -1355,7 +1355,7 @@
       "bundleId": "com.momoxie.quickkey",
       "category": "tool",
       "weight": 1,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/10/0d/de100ddd-3740-fd68-0b39-dd3fdac518fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/09/ee/6e09ee42-abaa-27e2-d93d-c65f99e45da6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "QuickKey: Copy Paste Keyboard",
@@ -1377,95 +1377,39 @@
           "name": "QuickKey: Zwischenablage",
           "subtitle": "Schöne Schrift & Kaomoji"
         },
-        "it": {
-          "name": "QuickKey: Copia e Incolla",
-          "subtitle": "Scritte particolari e kaomoji"
-        },
-        "pl": {
-          "name": "QuickKey: Kopiuj i wklej",
-          "subtitle": "Klawiatura, kaomoji, czcionki"
-        },
-        "ru": {
-          "name": "QuickKey: Клавиатура и шрифты",
-          "subtitle": "Каомодзи, смайлики, символы"
-        },
-        "zh_Hans": {
-          "name": "快捷键盘－复制粘贴、颜文字",
-          "subtitle": "计算器键盘、特殊字体、常用语"
+        "he": {
+          "name": "QuickKey: מקלדת העתק הדבק",
+          "subtitle": "קאומוג'י, גופנים וסמלים"
         },
         "cs": {
           "name": "QuickKey: Kopírovat a vložit",
           "subtitle": "Klávesnice, kaomoji a fonty"
         },
-        "ms": {
-          "name": "QuickKey: Papan Kekunci Copy",
-          "subtitle": "Kaomoji, fon cantik & simbol"
-        },
-        "te": {
-          "name": "QuickKey: Copy Paste Keyboard",
-          "subtitle": "Kaomoji, stylish fonts, calc"
-        },
-        "ro": {
-          "name": "QuickKey: Copiere și lipire",
-          "subtitle": "Tastatură, kaomoji și fonturi"
+        "vi": {
+          "name": "QuickKey: Bàn phím Copy Paste",
+          "subtitle": "Kí tự đặc biệt, kaomoji, font"
         },
         "sk": {
           "name": "QuickKey: Kopírovať a vložiť",
           "subtitle": "Klávesnica, kaomoji a fonty"
         },
-        "th": {
-          "name": "QuickKey: คีย์บอร์ดคัดลอก",
-          "subtitle": "ฟอนต์ อักษรพิเศษ คาโอโมจิ"
-        },
-        "tr": {
-          "name": "QuickKey: Kopyala Yapıştır",
-          "subtitle": "Klavye, kaomoji ve süslü yazı"
-        },
-        "sl": {
-          "name": "QuickKey: Kopiraj in prilepi",
-          "subtitle": "Tipkovnica, kaomoji in pisave"
-        },
-        "ca": {
-          "name": "QuickKey: Copiar i enganxar",
-          "subtitle": "Lletres boniques i kaomoji"
-        },
-        "ar": {
-          "name": "QuickKey: كيبورد نسخ ولصق",
-          "subtitle": "زخرفة خطوط، رموز، كاوموجي"
-        },
-        "fi": {
-          "name": "QuickKey: Kopioi ja liitä",
-          "subtitle": "Näppäimistö, kaomojit, fontit"
-        },
-        "id": {
-          "name": "QuickKey: Keyboard Copy Paste",
-          "subtitle": "Kaomoji, font keren & simbol"
-        },
-        "el": {
-          "name": "QuickKey: Αντιγραφή επικόλληση",
-          "subtitle": "Πληκτρολόγιο, kaomoji, fonts"
+        "ko": {
+          "name": "QuickKey - 복붙·특수문자 키보드",
+          "subtitle": "카오모지·계산기·자주 쓰는 문구"
         },
         "hu": {
           "name": "QuickKey: Másolás beillesztés",
           "subtitle": "Billentyűzet, kaomoji, betűk"
         },
-        "nb": {
-          "name": "QuickKey: Kopier og lim inn",
-          "subtitle": "Tastatur, kaomoji og fonter"
-        },
-        "vi": {
-          "name": "QuickKey: Bàn phím Copy Paste",
-          "subtitle": "Kí tự đặc biệt, kaomoji, font"
-        },
-        "ta": {
+        "bn": {
           "name": "QuickKey: Copy Paste Keyboard",
           "subtitle": "Kaomoji, stylish fonts, calc"
         },
-        "nl": {
-          "name": "QuickKey: Kopiëren en plakken",
-          "subtitle": "Toetsenbord, kaomoji & letters"
+        "zh_Hans": {
+          "name": "快捷键盘－复制粘贴、颜文字",
+          "subtitle": "计算器键盘、特殊字体、常用语"
         },
-        "bn": {
+        "ta": {
           "name": "QuickKey: Copy Paste Keyboard",
           "subtitle": "Kaomoji, stylish fonts, calc"
         },
@@ -1473,37 +1417,93 @@
           "name": "QuickKey: Kopiera & klistra in",
           "subtitle": "Tangentbord, kaomoji, typsnitt"
         },
-        "ja": {
-          "name": "QuickKey - 定型文キーボード",
-          "subtitle": "コピペ・顔文字・電卓をワンタップ"
+        "it": {
+          "name": "QuickKey: Copia e Incolla",
+          "subtitle": "Scritte particolari e kaomoji"
         },
         "hi": {
           "name": "QuickKey: Copy Paste Keyboard",
           "subtitle": "Kaomoji, stylish fonts, calc"
         },
-        "zh_Hant": {
-          "name": "快捷鍵盤－複製貼上、顏文字",
-          "subtitle": "計算機鍵盤、可愛符號、特殊字體"
-        },
-        "ko": {
-          "name": "QuickKey - 복붙·특수문자 키보드",
-          "subtitle": "카오모지·계산기·자주 쓰는 문구"
-        },
         "hr": {
           "name": "QuickKey: Kopiraj i zalijepi",
           "subtitle": "Tipkovnica, kaomoji i fontovi"
+        },
+        "ro": {
+          "name": "QuickKey: Copiere și lipire",
+          "subtitle": "Tastatură, kaomoji și fonturi"
+        },
+        "fi": {
+          "name": "QuickKey: Kopioi ja liitä",
+          "subtitle": "Näppäimistö, kaomojit, fontit"
         },
         "da": {
           "name": "QuickKey: Kopier og indsæt",
           "subtitle": "Tastatur, kaomoji og fonte"
         },
+        "nb": {
+          "name": "QuickKey: Kopier og lim inn",
+          "subtitle": "Tastatur, kaomoji og fonter"
+        },
+        "tr": {
+          "name": "QuickKey: Kopyala Yapıştır",
+          "subtitle": "Klavye, kaomoji ve süslü yazı"
+        },
+        "el": {
+          "name": "QuickKey: Αντιγραφή επικόλληση",
+          "subtitle": "Πληκτρολόγιο, kaomoji, fonts"
+        },
+        "ca": {
+          "name": "QuickKey: Copiar i enganxar",
+          "subtitle": "Lletres boniques i kaomoji"
+        },
+        "th": {
+          "name": "QuickKey: คีย์บอร์ดคัดลอก",
+          "subtitle": "ฟอนต์ อักษรพิเศษ คาโอโมจิ"
+        },
+        "sl": {
+          "name": "QuickKey: Kopiraj in prilepi",
+          "subtitle": "Tipkovnica, kaomoji in pisave"
+        },
+        "zh_Hant": {
+          "name": "快捷鍵盤－複製貼上、顏文字",
+          "subtitle": "計算機鍵盤、可愛符號、特殊字體"
+        },
+        "id": {
+          "name": "QuickKey: Keyboard Copy Paste",
+          "subtitle": "Kaomoji, font keren & simbol"
+        },
+        "te": {
+          "name": "QuickKey: Copy Paste Keyboard",
+          "subtitle": "Kaomoji, stylish fonts, calc"
+        },
+        "ru": {
+          "name": "QuickKey: Клавиатура и шрифты",
+          "subtitle": "Каомодзи, смайлики, символы"
+        },
+        "ja": {
+          "name": "QuickKey - 定型文キーボード",
+          "subtitle": "コピペ・顔文字・電卓をワンタップ"
+        },
+        "ms": {
+          "name": "QuickKey: Papan Kekunci Copy",
+          "subtitle": "Kaomoji, fon cantik & simbol"
+        },
+        "ar": {
+          "name": "QuickKey: كيبورد نسخ ولصق",
+          "subtitle": "زخرفة خطوط، رموز، كاوموجي"
+        },
         "uk": {
           "name": "QuickKey: Копіювати й вставити",
           "subtitle": "Клавіатура, каомодзі, шрифти"
         },
-        "he": {
-          "name": "QuickKey: מקלדת העתק הדבק",
-          "subtitle": "קאומוג'י, גופנים וסמלים"
+        "pl": {
+          "name": "QuickKey: Kopiuj i wklej",
+          "subtitle": "Klawiatura, kaomoji, czcionki"
+        },
+        "nl": {
+          "name": "QuickKey: Kopiëren en plakken",
+          "subtitle": "Toetsenbord, kaomoji & letters"
         }
       },
       "ratings": {
@@ -1591,7 +1591,7 @@
       "bundleId": "com.momoxie.marquee",
       "category": "tool",
       "weight": 1,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/eb/43/9deb4341-35dd-52e1-5ba1-3472a9d634a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/14/88/e81488cb-99dc-fa72-6b67-05c425547083/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "i18n": {
         "en": {
           "name": "LED Banner: Marquee Sign",
