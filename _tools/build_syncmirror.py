@@ -29,22 +29,28 @@ LOCALES = [
     ("zh-hk/", "zh-Hant-HK", "zh-HK", "繁體中文（香港）"),
     ("ko/", "ko", "ko", "한국어"),
     ("ja/", "ja", "ja", "日本語"),
+    ("zh-hans/", "zh-Hans", "zh-Hans", "简体中文"),
+    ("tr/", "tr", "tr", "Türkçe"),
+    ("fr/", "fr", "fr", "Français"),
 ]
 
 # 頁首按鈕用的短名稱：台灣與香港都是繁中，要分得出來
-SHORT_NAME = {"": "EN", "zh-tw/": "繁中・台灣", "zh-hk/": "繁中・香港", "ko/": "한국어", "ja/": "日本語"}
+SHORT_NAME = {"": "EN", "zh-tw/": "繁中・台灣", "zh-hk/": "繁中・香港", "ko/": "한국어", "ja/": "日本語",
+              "zh-hans/": "简体中文", "tr/": "Türkçe", "fr/": "Français"}
 
 FONT_EXTRA = {
     "zh-tw/": "Noto+Sans+TC:wght@400;500;600;700",
     "zh-hk/": "Noto+Sans+HK:wght@400;500;600;700",
     "ko/": "Noto+Sans+KR:wght@400;500;600;700",
     "ja/": "Noto+Sans+JP:wght@400;500;600;700",
+    "zh-hans/": "Noto+Sans+SC:wght@400;500;600;700",
 }
 FONT_FAMILY = {
     "zh-tw/": "'Noto Sans TC'",
     "zh-hk/": "'Noto Sans HK'",
     "ko/": "'Noto Sans KR'",
     "ja/": "'Noto Sans JP'",
+    "zh-hans/": "'Noto Sans SC'",
 }
 
 T = {}
@@ -347,6 +353,183 @@ T["ja/"] = dict(
     home_label="SyncMirror ホーム",
 )
 
+T["zh-hans/"] = dict(
+    title="SyncMirror Player 练舞神器｜K-pop 翻跳练习 App：镜像、慢放、AB 循环、录像对比",
+    desc="手机练舞 App：视频镜像翻转、0.25 倍慢放、AB 区间反复练卡住的段落，跟着音乐录下自己，和原视频并排对比，动作差在哪一眼就知道。",
+    keywords="练舞 App, 练舞神器, 韩舞, 翻跳, kpop 练舞, 镜像视频, 视频左右翻转, 慢速播放, AB 循环, 舞蹈练习, 录像对比, 扒舞",
+    og_title="SyncMirror 练舞神器：镜像、慢放、循环、录像对比",
+    download="下载",
+    badge="台湾 App Store 评分 4.9",
+    h1_html='学舞不用再凭感觉。<br><span class="gold">差在哪，<wbr>一眼看出来。</span>',
+    hero_p="导入任意舞蹈视频：镜像翻转、放慢，把卡住的八拍单独循环，再跟着音乐录下自己，和原视频并排对比。",
+    cta_how="看看怎么用",
+    how_label="使用方法",
+    how_title="三步把翻跳练整齐",
+    how_desc="不用注册、不用设置，打开就能练。",
+    steps=[
+        ("导入视频", "从相册或“文件”里选择练习室版、教学视频。"),
+        ("镜像、慢放、循环", "画面左右翻转，跟跳不会反；放慢到 0.25 倍，只循环总跳错的那一段。"),
+        ("录像对比", "跟着音乐录下自己，录完直接和原视频并排看。"),
+    ],
+    feat_label="功能介绍",
+    feat_title="为认真练习而做，不只是播放器",
+    feat_desc="从“差不多”练到“整齐”需要的工具都在这里。",
+    features=[
+        ("变速播放", "0.25x～2.0x。慢放拆解细节，熟练后加速练体力。"),
+        ("AB 循环", "设好起点和终点，那一段无限重播，不用反复拖进度条。"),
+        ("同步录像", "录像时同步播放原曲，录出来直接卡在节拍上。"),
+        ("并排对比", "你的录像和原视频一起播放，可以微调时间差，逐帧对齐。"),
+        ("镜像模式", "画面左右翻转，就像在舞蹈教室对着镜子跳。"),
+        ("画中画", "视频缩成小窗，一边看歌词或用其他 App，一边练。"),
+    ],
+    use_label="适合谁",
+    use_title="翻跳，以及所有“看着学”的技能",
+    use_desc="为舞者设计，凡是需要看示范、反复模仿的练习都能用。",
+    uses=["K-pop 翻跳", "舞蹈课复习", "随机舞蹈", "健身训练", "瑜伽／体态", "武术", "高尔夫挥杆", "康复训练"],
+    rev_label="用户评价",
+    rev_title="App Store 上的真实评论",
+    reviews=[
+        ("“对跳舞的人来说，除了慢放，A-B 循环是最重要的功能。下载这个 App 之后，我把其他的都删了。”", "App Store 评论（台湾）· 2026 年 2 月 · 译文"),
+        ("“对我自己练习真的很有帮助，尤其是录像对比功能，太好用了。”", "App Store 评论（台湾）· 2026 年 6 月 · 译文"),
+        ("“刚学跳舞，动作总跟不上。镜像加慢放之后，可以一点点跟上了。”", "App Store 评论（台湾）· 2026 年 1 月 · 译文"),
+    ],
+    faq_label="常见问题",
+    faq_title="常见问题",
+    faqs=[
+        ("手机上怎么把舞蹈视频镜像（左右翻转）？", "把视频导入 SyncMirror，在播放器里点镜像按钮，画面就会左右翻转。示范者往他的右边移动，你也往你的右边移动，就像对着教室的镜子跳。镜像功能免费。"),
+        ("怎么把某一段放慢、反复播放？", "速度可以在 0.25x～2.0x 之间调节，再用 AB 循环设好起点和终点，SyncMirror 就只重播这一段，直到你停下。两项功能都免费。"),
+        ("怎么把自己跳的和原视频对比？", "点录像后，SyncMirror 播放原曲，同时用相机录下你。录完后两段视频并排播放，可以微调时间差，也能合成一个左右并排的视频保存或分享。"),
+        ("SyncMirror 免费吗？", "免费。导入视频、镜像、变速、AB 循环都免费；录像对比和合成导出每天有免费次数。升级 PRO 后没有每日上限、没有水印，也没有广告。"),
+        ("支持哪些设备？", "iOS 15.0 及以上的 iPhone、iPad，以及 Android 手机。"),
+        ("只能练韩舞吗？", "不是。任何舞种都可以，健身、瑜伽、武术、高尔夫、康复训练等看着示范跟做的练习也适用。"),
+    ],
+    final_title_html='别再凭感觉练了。<span class="gold">让进步看得见。</span>',
+    final_desc="免费下载，无需注册。",
+    privacy="隐私政策",
+    terms="使用条款",
+    suggest="本页面有简体中文版",
+    lang_label="语言",
+    home_label="SyncMirror 首页",
+)
+
+T["tr/"] = dict(
+    title="SyncMirror: Dans Öğren & Ayna | K-pop dans pratiği uygulaması",
+    desc="iPhone ve Android’de dans cover çalış: videoyu aynala, 0.25x’e kadar yavaşlat, zor kısmı döngüye al, sonra kendini kaydedip orijinaliyle yan yana karşılaştır.",
+    keywords="dans öğrenme uygulaması, dans pratiği, kpop dans, dance cover, video aynalama, videoyu yatay çevirme, ağır çekim video, AB döngü, dans videosu karşılaştırma, koreografi çalışma",
+    og_title="SyncMirror – Aynala, yavaşlat, döngüye al, kaydet ve dansını karşılaştır",
+    download="İndir",
+    badge="Tayvan App Store puanı 4.9",
+    h1_html='Koreografiyi öğren.<br><span class="gold">Nerede kaydığını tam olarak gör.</span>',
+    hero_p="Herhangi bir dans videosunu içe aktar. Aynala, yavaşlat, zorlandığın sekizliği döngüye al, sonra kendini kaydedip orijinaliyle yan yana karşılaştır.",
+    cta_how="Nasıl çalıştığını gör",
+    how_label="Nasıl çalışır",
+    how_title="Daha temiz bir cover için üç adım",
+    how_desc="Hesap yok, kurulum yok. Uygulamayı aç ve çalışmaya başla.",
+    steps=[
+        ("Video içe aktar", "Fotoğraf arşivinden veya Dosyalar’dan bir dans pratiği ya da ders videosu seç."),
+        ("Aynala, yavaşlat, döngüye al", "Görüntüyü çevir ki sol solda kalsın, 0.25x’e düşür ve yalnızca sürekli kaçırdığın kısmı tekrarla."),
+        ("Kaydet ve karşılaştır", "Müzik çalarken kendini kaydet, ardından çekimini orijinalin yanında izle."),
+    ],
+    feat_label="Özellikler",
+    feat_title="Sadece izlemek için değil, gerçekten çalışmak için",
+    feat_desc="“Neredeyse oldu”dan “tertemiz”e geçmek için gereken her şey.",
+    features=[
+        ("Hız kontrolü", "0.25x’ten 2.0x’e. Hareketleri ağır çekimde çöz ya da kondisyon için hızlandır."),
+        ("AB döngüsü", "Başlangıç ve bitiş noktasını işaretle, o bölüm sürekli tekrar etsin. Zaman çizgisini sürüklemeye son."),
+        ("Eşzamanlı kayıt", "Kayıt sırasında referans müzik çalar, böylece çekimin baştan ritimde olur."),
+        ("Yan yana karşılaştırma", "Kaydın ve orijinal birlikte oynar. Zaman farkını ayarlayıp kare kare hizala."),
+        ("Ayna modu", "Videoyu yatay çevir; stüdyo aynasının önünde dans eder gibi seninle aynı yöne baksın."),
+        ("Resim İçinde Resim", "Sözlere veya başka uygulamalara bakarken videoyu küçük pencerede tut."),
+    ],
+    use_label="Kimler için",
+    use_title="Dans cover’ları ve taklit ederek öğrendiğin her şey",
+    use_desc="Dansçılar için tasarlandı; izleyip tekrarladığın her beceride kullanılır.",
+    uses=["K-pop dance cover", "Koreografi dersleri", "Random play dance", "Fitness / antrenman", "Yoga / duruş", "Dövüş sanatları", "Golf vuruşu", "Fizik tedavi"],
+    rev_label="Yorumlar",
+    rev_title="Dansçılar App Store’da ne diyor",
+    reviews=[
+        ("“Dansçılar için yavaşlatmanın yanında en önemli şey A-B döngüsü. Bu uygulamayı indirdikten sonra diğerlerinin hepsini sildim.”", "App Store yorumu, Tayvan · Şubat 2026 (çeviri)"),
+        ("“Kendi çalışmama gerçekten çok yardımcı oldu, özellikle kaydedip karşılaştırma özelliği harika.”", "App Store yorumu, Tayvan · Haziran 2026 (çeviri)"),
+        ("“Dansa yeni başladım ve yetişemiyordum. Aynalayıp yavaşlatınca yavaş yavaş takip edebildim.”", "App Store yorumu, Tayvan · Ocak 2026 (çeviri)"),
+    ],
+    faq_label="SSS",
+    faq_title="Sık sorulan sorular",
+    faqs=[
+        ("Telefonda dans videosunu nasıl aynalarım?", "Videoyu SyncMirror’a aktar ve oynatıcıdaki ayna düğmesine dokun. Görüntü yatay olarak çevrilir; dansçı sağa gittiğinde sen de sağına gidersin, tıpkı stüdyo aynasını takip eder gibi. Aynalama ücretsizdir."),
+        ("Dansın bir bölümünü nasıl yavaşlatıp döngüye alırım?", "Hızı 0.25x ile 2.0x arasında ayarla, sonra AB döngüsüyle bölümün başını ve sonunu işaretle. SyncMirror sen durdurana kadar yalnızca o kısmı tekrarlar. İkisi de ücretsizdir."),
+        ("Dansımı orijinal videoyla nasıl karşılaştırırım?", "Kayda dokun: SyncMirror referans müziği çalarken kamera seni kaydeder. Sonrasında iki video yan yana oynar; zaman farkını ince ayarlayabilir ve ikisini tek bir yan yana videoda birleştirip kaydedebilir veya paylaşabilirsin."),
+        ("SyncMirror ücretsiz mi?", "Evet. Video aktarma, aynalama, hız kontrolü ve AB döngüsü ücretsizdir. Kayıt, karşılaştırma ve birleştirme için günlük ücretsiz hak vardır. PRO günlük sınırları, filigranı ve reklamları kaldırır."),
+        ("Hangi cihazlar destekleniyor?", "iOS 15.0 veya sonrasını kullanan iPhone ve iPad ile Android telefonlar."),
+        ("Yalnızca K-pop için mi?", "Hayır. Her dans türü olur; antrenman, yoga, dövüş sanatları, golf ve rehabilitasyon egzersizleri için de kullanılıyor, yani izleyip taklit ederek öğrendiğin her şey."),
+    ],
+    final_title_html='Tahmin etmeyi bırak. <span class="gold">Gelişimini görmeye başla.</span>',
+    final_desc="İndirmesi ücretsiz. Hesap gerekmez.",
+    privacy="Gizlilik Politikası",
+    terms="Kullanım Koşulları",
+    suggest="Bu sayfanın Türkçesi de var",
+    lang_label="Dil",
+    home_label="SyncMirror ana sayfa",
+)
+
+T["fr/"] = dict(
+    title="SyncMirror : Danse en Miroir | Appli d’entraînement K-pop",
+    desc="Travaillez vos covers sur iPhone et Android : affichez la vidéo en miroir, ralentissez jusqu’à 0.25x, bouclez le passage difficile, puis filmez-vous et comparez côte à côte avec l’original.",
+    keywords="appli pour apprendre à danser, entraînement danse, dance cover kpop, vidéo miroir, retourner une vidéo, danse au ralenti, boucle AB, comparer deux vidéos de danse, apprendre une chorégraphie",
+    og_title="SyncMirror – Miroir, ralenti, boucle, enregistrement et comparaison",
+    download="Télécharger",
+    badge="Noté 4,9 sur l’App Store à Taïwan",
+    h1_html='Apprenez la choré.<br><span class="gold">Voyez exactement ce qui cloche.</span>',
+    hero_p="Importez n’importe quelle vidéo de danse. Mettez-la en miroir, ralentissez, bouclez le huit qui coince, puis filmez-vous et comparez côte à côte avec l’original.",
+    cta_how="Voir comment ça marche",
+    how_label="Fonctionnement",
+    how_title="Trois étapes pour un cover plus propre",
+    how_desc="Sans compte ni réglages. Ouvrez l’appli et entraînez-vous.",
+    steps=[
+        ("Importez une vidéo", "Choisissez une vidéo d’entraînement ou un tutoriel dans votre photothèque ou dans Fichiers."),
+        ("Miroir, ralenti, boucle", "Retournez l’image pour que la gauche reste à gauche, descendez à 0.25x et ne répétez que le passage qui vous échappe."),
+        ("Filmez et comparez", "Filmez-vous pendant que la musique joue, puis regardez votre prise à côté de l’original."),
+    ],
+    feat_label="Fonctionnalités",
+    feat_title="Conçue pour s’entraîner, pas seulement pour regarder",
+    feat_desc="Tout ce qu’il faut pour passer de « presque » à « nickel ».",
+    features=[
+        ("Réglage de la vitesse", "De 0.25x à 2.0x. Décomposez les mouvements au ralenti ou accélérez pour travailler l’endurance."),
+        ("Boucle AB", "Placez un début et une fin, et la section se répète sans fin. Plus besoin de manipuler la barre de lecture."),
+        ("Enregistrement synchronisé", "La musique de référence joue pendant que vous filmez : votre prise est déjà dans le tempo."),
+        ("Comparaison côte à côte", "Votre vidéo et l’original sont lus ensemble. Ajustez le décalage pour les aligner image par image."),
+        ("Mode miroir", "Retournez la vidéo horizontalement pour danser comme face au miroir du studio."),
+        ("Image dans l’image", "Gardez la vidéo dans une fenêtre flottante pendant que vous consultez les paroles ou d’autres applis."),
+    ],
+    use_label="Pour qui",
+    use_title="Les dance covers et tout ce qu’on apprend en imitant",
+    use_desc="Pensée pour les danseurs, utile pour toute pratique où l’on observe puis répète.",
+    uses=["Dance covers K-pop", "Cours de chorégraphie", "Random play dance", "Fitness / musculation", "Yoga / posture", "Arts martiaux", "Swing de golf", "Rééducation"],
+    rev_label="Avis",
+    rev_title="Ce que les danseurs disent sur l’App Store",
+    reviews=[
+        ("« Pour les danseurs, la boucle A-B est ce qui compte le plus après le ralenti. Après avoir téléchargé cette appli, j’ai supprimé toutes les autres. »", "Avis App Store, Taïwan · févr. 2026 (traduit)"),
+        ("« Elle m’a vraiment aidé à m’entraîner, surtout la fonction d’enregistrement et de comparaison, c’est génial. »", "Avis App Store, Taïwan · juin 2026 (traduit)"),
+        ("« Je débute en danse et je n’arrivais pas à suivre. Avec le miroir et le ralenti, j’ai pu suivre petit à petit. »", "Avis App Store, Taïwan · janv. 2026 (traduit)"),
+    ],
+    faq_label="FAQ",
+    faq_title="Questions fréquentes",
+    faqs=[
+        ("Comment mettre une vidéo de danse en miroir sur mon téléphone ?", "Importez la vidéo dans SyncMirror et touchez le bouton miroir du lecteur. L’image se retourne horizontalement : quand le danseur va vers sa droite, vous allez vers la vôtre, comme face au miroir d’un studio. Le miroir est gratuit."),
+        ("Comment ralentir et boucler un passage précis ?", "Réglez la vitesse entre 0.25x et 2.0x, puis utilisez la boucle AB pour marquer le début et la fin du passage. SyncMirror répète uniquement cette partie jusqu’à ce que vous l’arrêtiez. Les deux sont gratuits."),
+        ("Comment comparer ma danse avec la vidéo originale ?", "Touchez Enregistrer : SyncMirror joue la musique de référence pendant que la caméra vous filme. Les deux vidéos sont ensuite lues côte à côte ; vous pouvez affiner le décalage et les fusionner en une seule vidéo à enregistrer ou partager."),
+        ("SyncMirror est-elle gratuite ?", "Oui. L’importation, le miroir, le réglage de la vitesse et la boucle AB sont gratuits. L’enregistrement, la comparaison et la fusion ont un quota quotidien gratuit. PRO supprime les limites quotidiennes, le filigrane et les publicités."),
+        ("Quels appareils sont compatibles ?", "Les iPhone et iPad sous iOS 15.0 ou version ultérieure, ainsi que les téléphones Android."),
+        ("Est-ce réservé à la K-pop ?", "Non. Tous les styles de danse conviennent, et certains l’utilisent aussi pour le fitness, le yoga, les arts martiaux, le golf ou la rééducation : tout ce qui s’apprend en regardant et en imitant."),
+    ],
+    final_title_html='Arrêtez de deviner. <span class="gold">Voyez vos progrès.</span>',
+    final_desc="Téléchargement gratuit. Aucun compte requis.",
+    privacy="Politique de confidentialité",
+    terms="Conditions d’utilisation",
+    suggest="Cette page existe aussi en français",
+    lang_label="Langue",
+    home_label="Accueil SyncMirror",
+)
+
 APPLE_SVG = '<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
 PLAY_SVG = '<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm1.377-.47L15.98 7.076l-2.87 2.87L5.418 2.253l-.431-.909zm0 21.312l-.43-.909 7.69-7.693 2.87 2.87L4.988 22.656zM21.434 10.88l-3.678 2.074-3.192-3.192 3.192-3.192 3.678 2.074a1.235 1.235 0 0 1 0 2.236z"/></svg>'
 
@@ -387,7 +570,8 @@ def build(slug, lang, hreflang, menu_name):
     alternates = "\n".join(
         f'  <link rel="alternate" hreflang="{h}" href="{BASE + s}">' for s, _, h, _ in LOCALES
     ) + f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}">'
-    og_locales = {"": "en_US", "zh-tw/": "zh_TW", "zh-hk/": "zh_HK", "ko/": "ko_KR", "ja/": "ja_JP"}
+    og_locales = {"": "en_US", "zh-tw/": "zh_TW", "zh-hk/": "zh_HK", "ko/": "ko_KR", "ja/": "ja_JP",
+                  "zh-hans/": "zh_CN", "tr/": "tr_TR", "fr/": "fr_FR"}
     og_alt = "\n".join(
         f'  <meta property="og:locale:alternate" content="{og_locales[s]}">' for s, *_ in LOCALES if s != slug
     )
@@ -478,8 +662,9 @@ def build(slug, lang, hreflang, menu_name):
     suggest_map = {h: {"url": BASE + s, "text": T[s]["suggest"], "name": n} for s, _, h, n in LOCALES}
     suggest_js = json.dumps(suggest_map, ensure_ascii=False)
 
-    legal_anchor = "" if slug in ("zh-tw/", "zh-hk/") else "en-"
-    support_label = {"": "Support", "zh-tw/": "支援", "zh-hk/": "支援", "ko/": "지원", "ja/": "サポート"}[slug]
+    legal_anchor = "" if slug in ("zh-tw/", "zh-hk/", "zh-hans/") else "en-"
+    support_label = {"": "Support", "zh-tw/": "支援", "zh-hk/": "支援", "ko/": "지원", "ja/": "サポート",
+                     "zh-hans/": "支持", "tr/": "Destek", "fr/": "Assistance"}[slug]
     # 回到開發者的 App 清單（站內連結）；中文首頁在 /，其他語言用英文首頁 /en/
     home_href, home_label = {
         "": ("/en/", "All apps by H.C"),
@@ -487,6 +672,9 @@ def build(slug, lang, hreflang, menu_name):
         "zh-hk/": ("/", "H.C 的所有 App"),
         "ko/": ("/en/", "H.C의 다른 앱"),
         "ja/": ("/en/", "H.C のほかのアプリ"),
+        "zh-hans/": ("/", "H.C 的所有 App"),
+        "tr/": ("/en/", "H.C’nin tüm uygulamaları"),
+        "fr/": ("/en/", "Toutes les applis de H.C"),
     }[slug]
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -657,10 +845,14 @@ def build(slug, lang, hreflang, menu_name):
       var CURRENT = "{hreflang}";
       function pick(tag) {{
         tag = (tag || "").toLowerCase();
+        // 簡體（zh-CN、zh-SG、zh-Hans*）要先判斷，其他中文才落到繁中
+        if (/^zh-(cn|sg)|^zh-hans/.test(tag)) return "zh-Hans";
         if (/^zh-(hk|mo)|^zh-hant-(hk|mo)|^yue/.test(tag)) return "zh-HK";
         if (/^zh/.test(tag)) return "zh-TW";
         if (/^ko/.test(tag)) return "ko";
         if (/^ja/.test(tag)) return "ja";
+        if (/^tr/.test(tag)) return "tr";
+        if (/^fr/.test(tag)) return "fr";
         if (/^en/.test(tag)) return "en";
         return null;
       }}
