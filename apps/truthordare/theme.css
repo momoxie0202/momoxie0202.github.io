@@ -2,3 +2,13 @@
 :root{--bg:#fff3e2;--ink:#1f1a17;--soft:#4a4038;--mute:#73665a;--line:#f0dcc2;--accent:#c93a25;--panel:#fde6cc;--btn:#1f1a17;--btnt:#fff3e2;--f:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",system-ui,sans-serif;--hf:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",system-ui,sans-serif;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d1512;--ink:#f8ebdf;--soft:#d0bfb1;--mute:#a69282;--line:#3a2b25;--accent:#ff7a5c;--panel:#2b1f1a;--btn:#ff7a5c;--btnt:#1d1512}}
 :root[data-theme=dark]{--bg:#1d1512;--ink:#f8ebdf;--soft:#d0bfb1;--mute:#a69282;--line:#3a2b25;--accent:#ff7a5c;--panel:#2b1f1a;--btn:#ff7a5c;--btnt:#1d1512}
+
+/* 右到左（阿拉伯語頁）：覆寫 ../app.css 裡寫死左右方向的規則 */
+[dir="rtl"] .brand { margin-right: 0; margin-left: auto; }
+[dir="rtl"] .lang-menu ul { right: auto; left: 0; }
+[dir="rtl"] .faq summary { padding: 18px 0 18px 36px; }
+[dir="rtl"] .faq summary::after { right: auto; left: 4px; }
+[dir="rtl"] .tips li { padding-left: 0; padding-right: 20px; }
+[dir="rtl"] .tips li::before { left: auto; right: 0; }
+[dir="rtl"] .cmp th, [dir="rtl"] .cmp td { text-align: right; }
+[dir="rtl"] .cmp td:first-child { padding-left: 10px; padding-right: 0; }
